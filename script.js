@@ -289,6 +289,48 @@
     });
   }
 
+  /* ── Smart Image Lazy Loader (IntersectionObserver) ─────── */
+  function initLazyLoader() {
+    const lazyImgs = Array.from(document.querySelectorAll("img[data-src]"));
+    if (!lazyImgs.length) return;
+
+    function loadImg(img) {
+      const realSrc = img.getAttribute("data-src");
+      if (!realSrc) return;
+      img.removeAttribute("data-src");
+      img.addEventListener(
+        "load",
+        () => img.classList.add("lazy-loaded"),
+        { once: true }
+      );
+      img.addEventListener(
+        "error",
+        () => img.classList.add("lazy-loaded"),
+        { once: true }
+      );
+      img.src = realSrc;
+      if (img.complete) img.classList.add("lazy-loaded");
+    }
+
+    if (!("IntersectionObserver" in window)) {
+      lazyImgs.forEach(loadImg);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          loadImg(entry.target);
+          obs.unobserve(entry.target);
+        });
+      },
+      { rootMargin: "280px 0px", threshold: 0.01 }
+    );
+
+    lazyImgs.forEach((img) => observer.observe(img));
+  }
+
   /* ── Bootstrap ──────────────────────────────────────────── */
   function init() {
     initMobileMenu();
@@ -298,6 +340,7 @@
     initActiveNav();
     initScrollReveal();
     initSpeakerModal();
+    initLazyLoader();
     
     // Set initial language from storage
     const currentLang = getInitialLang();
