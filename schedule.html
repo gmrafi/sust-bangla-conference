@@ -90,7 +90,7 @@
   <div class="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8 py-3.5">
 
     <a href="index.html#home" class="flex items-center gap-3 sm:gap-3.5 shrink-0" aria-label="ICBLL-2026 Home">
-      <img src="assets/sust-logo.png" alt="SUST Logo" class="h-10 sm:h-11 w-auto object-contain shrink-0">
+      <img src="assets/sust-logo.png" alt="SUST Logo" class="h-10 sm:h-11 w-auto object-contain shrink-0" decoding="async" fetchpriority="high">
       <div>
         <p class="font-display font-bold text-lg sm:text-xl leading-none text-slate-950 whitespace-nowrap">ICBLL-2026</p>
         <p class="text-xs font-bold mt-1 text-slate-700 hidden sm:block whitespace-nowrap">
@@ -226,7 +226,7 @@
   </header>
 
   <!-- ── MAIN PROGRAMME SCHEDULE ─────────────────────────────── -->
-  <section id="main-programme" class="section-py bg-white border-b-2 border-slate-200">
+  <section id="main-programme" class="lazy-section section-py bg-white border-b-2 border-slate-200">
     <div class="mx-auto max-w-5xl px-6">
       <div class="text-center max-w-2xl mx-auto">
         <span class="section-eyebrow">
@@ -571,7 +571,7 @@
   </section>
 
   <!-- ── PARALLEL SESSION SCHEDULES (01–13) ──────────────────── -->
-  <section id="parallel-sessions" class="section-py subtle-grid bg-slate-50 border-b-2 border-slate-200">
+  <section id="parallel-sessions" class="lazy-section section-py subtle-grid bg-slate-50 border-b-2 border-slate-200">
     <div class="mx-auto max-w-6xl px-6">
       <div class="text-center max-w-2xl mx-auto">
         <span class="section-eyebrow">
@@ -613,15 +613,26 @@
 
       <!-- Rendered Sessions Container -->
       <div id="sessions-container" class="mt-8 space-y-8"></div>
+
+      <!-- Progressive Lazy Session Sentinel -->
+      <div id="sessions-sentinel" class="hidden mt-8 py-5 px-6 rounded-2xl border border-slate-200 bg-white text-center shadow-sm flex-col sm:flex-row items-center justify-between gap-3">
+        <span id="sessions-sentinel-text" class="text-xs font-semibold text-slate-600">
+          পরবর্তী সেশনগুলো লোড হচ্ছে...
+        </span>
+        <button id="load-all-sessions-btn" type="button" class="btn btn-sm btn-outline">
+          <span class="lang-bn">সকল সেশন একসাথে দেখুন</span>
+          <span class="lang-en">Load All Sessions Now</span>
+        </button>
+      </div>
     </div>
   </section>
 </main>
 
 <!-- ── FOOTER ──────────────────────────────────────────────── -->
-<footer id="site-footer" class="bg-slate-50 border-t-4 border-slate-900 text-slate-900 px-6 pt-12 pb-10">
+<footer id="site-footer" class="lazy-section bg-slate-50 border-t-4 border-slate-900 text-slate-900 px-6 pt-12 pb-10">
   <div class="mx-auto max-w-7xl flex flex-col md:flex-row items-center justify-between gap-6 text-xs font-semibold text-slate-700">
     <div class="flex items-center gap-3">
-      <img src="assets/sust-logo.png" alt="SUST Logo" class="h-10 w-auto object-contain">
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/sust-logo.png" alt="SUST Logo" class="h-10 w-auto object-contain" loading="lazy" decoding="async">
       <div>
         <p class="font-display font-bold text-sm text-slate-950">
           <span class="lang-bn">প্রথম আন্তর্জাতিক বাংলা ভাষা ও সাহিত্য সম্মেলন-২০২৬</span>
@@ -933,34 +944,14 @@
       .replace(/"/g, "&quot;");
   }
 
-  function render() {
-    const q = searchQuery.trim().toLowerCase();
-    let totalShownPapers = 0;
-    let html = "";
+  const sentinelEl = document.getElementById("sessions-sentinel");
+  const sentinelTextEl = document.getElementById("sessions-sentinel-text");
+  const loadAllBtn = document.getElementById("load-all-sessions-btn");
+  let renderedBatches = 3;
+  const BATCH_SIZE = 3;
 
-    PARALLEL_SESSIONS.forEach((s) => {
-      if (activeSession !== "all" && s.id !== activeSession) return;
-
-      const sessionHeaderMatch = !q ||
-        ("parallel session-" + s.id).includes(q) ||
-        s.room.toLowerCase().includes(q) ||
-        s.building.toLowerCase().includes(q) ||
-        s.chair.name.toLowerCase().includes(q) ||
-        s.coordinator.name.toLowerCase().includes(q);
-
-      const matchingPapers = s.papers.filter((p) => {
-        if (!q || sessionHeaderMatch) return true;
-        return (
-          p.presenter.toLowerCase().includes(q) ||
-          p.aff.toLowerCase().includes(q) ||
-          p.title.toLowerCase().includes(q)
-        );
-      });
-
-      if (matchingPapers.length === 0) return;
-      totalShownPapers += matchingPapers.length;
-
-      const rowsHtml = matchingPapers.map((p) => `
+  function buildSessionCard(s, matchingPapers) {
+    const rowsHtml = matchingPapers.map((p) => `
         <tr class="hover:bg-slate-50/80 transition-colors">
           <td class="px-4 py-3 text-xs font-extrabold text-slate-700 align-top whitespace-nowrap">${escapeHtml(p.sl)}</td>
           <td class="px-4 py-3 align-top">
@@ -971,8 +962,8 @@
         </tr>
       `).join("");
 
-      html += `
-        <article class="panel overflow-hidden shadow-sm border-slate-300">
+    return `
+        <article class="panel overflow-hidden shadow-sm border-slate-300 lazy-section">
           <div class="bg-slate-900 text-white px-6 py-4 flex flex-wrap items-center justify-between gap-3 border-b-2 border-amber-600">
             <div class="flex flex-wrap items-center gap-3">
               <span class="px-3 py-1 rounded-md bg-white text-slate-950 text-xs font-extrabold tracking-wider">
@@ -1025,26 +1016,114 @@
           </div>
         </article>
       `;
+  }
+
+  function getFilteredMatches() {
+    const q = searchQuery.trim().toLowerCase();
+    const matches = [];
+    let totalShownPapers = 0;
+
+    PARALLEL_SESSIONS.forEach((s) => {
+      if (activeSession !== "all" && s.id !== activeSession) return;
+
+      const sessionHeaderMatch = !q ||
+        ("parallel session-" + s.id).includes(q) ||
+        s.room.toLowerCase().includes(q) ||
+        s.building.toLowerCase().includes(q) ||
+        s.chair.name.toLowerCase().includes(q) ||
+        s.coordinator.name.toLowerCase().includes(q);
+
+      const matchingPapers = s.papers.filter((p) => {
+        if (!q || sessionHeaderMatch) return true;
+        return (
+          p.presenter.toLowerCase().includes(q) ||
+          p.aff.toLowerCase().includes(q) ||
+          p.title.toLowerCase().includes(q)
+        );
+      });
+
+      if (matchingPapers.length === 0) return;
+      totalShownPapers += matchingPapers.length;
+      matches.push({ session: s, papers: matchingPapers });
     });
 
-    if (!html) {
-      html = `
+    return { matches, totalShownPapers, isUnfilteredAll: activeSession === "all" && !q };
+  }
+
+  function updateSentinel(matches, shownCount, isUnfilteredAll) {
+    if (isUnfilteredAll && shownCount < matches.length) {
+      sentinelEl.classList.remove("hidden");
+      sentinelEl.classList.add("flex");
+      sentinelTextEl.textContent = `${shownCount}/${matches.length}টি সেশন প্রদর্শিত হচ্ছে · বাকি সেশনগুলো নিচে স্ক্রল করলেই স্বয়ংক্রিয়ভাবে লোড হবে`;
+    } else {
+      sentinelEl.classList.add("hidden");
+      sentinelEl.classList.remove("flex");
+    }
+  }
+
+  function render() {
+    const { matches, totalShownPapers, isUnfilteredAll } = getFilteredMatches();
+
+    if (matches.length === 0) {
+      containerEl.innerHTML = `
         <div class="panel p-10 text-center">
           <p class="font-bold text-slate-800 text-base">কোনো মিল পাওয়া যায়নি / No matching presentations found.</p>
           <p class="text-xs text-slate-600 mt-1">অনুগ্রহ করে অন্য নাম, শিরোনাম বা রুম নম্বর দিয়ে চেষ্টা করুন।</p>
         </div>
       `;
+      sentinelEl.classList.add("hidden");
+      countEl.textContent = `0টি প্রবন্ধ প্রদর্শিত হচ্ছে`;
+      return;
     }
 
-    containerEl.innerHTML = html;
+    const limit = isUnfilteredAll ? Math.min(renderedBatches, matches.length) : matches.length;
+    containerEl.innerHTML = matches.slice(0, limit).map((m) => buildSessionCard(m.session, m.papers)).join("");
     countEl.textContent = `${totalShownPapers}টি প্রবন্ধ প্রদর্শিত হচ্ছে`;
+    updateSentinel(matches, limit, isUnfilteredAll);
     if (window.lucide) lucide.createIcons();
   }
+
+  function appendNextBatch() {
+    const { matches, isUnfilteredAll } = getFilteredMatches();
+    if (!isUnfilteredAll || renderedBatches >= matches.length) return;
+    const prev = renderedBatches;
+    renderedBatches = Math.min(renderedBatches + BATCH_SIZE, matches.length);
+    const fragmentHtml = matches.slice(prev, renderedBatches).map((m) => buildSessionCard(m.session, m.papers)).join("");
+    containerEl.insertAdjacentHTML("beforeend", fragmentHtml);
+    updateSentinel(matches, renderedBatches, isUnfilteredAll);
+    if (window.lucide) lucide.createIcons();
+  }
+
+  if ("IntersectionObserver" in window && sentinelEl) {
+    const batchObserver = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          appendNextBatch();
+        }
+      },
+      { rootMargin: "320px 0px", threshold: 0.01 }
+    );
+    batchObserver.observe(sentinelEl);
+  }
+
+  loadAllBtn?.addEventListener("click", () => {
+    const { matches, isUnfilteredAll } = getFilteredMatches();
+    if (!isUnfilteredAll) return;
+    const prev = renderedBatches;
+    renderedBatches = matches.length;
+    containerEl.insertAdjacentHTML(
+      "beforeend",
+      matches.slice(prev).map((m) => buildSessionCard(m.session, m.papers)).join("")
+    );
+    updateSentinel(matches, renderedBatches, isUnfilteredAll);
+    if (window.lucide) lucide.createIcons();
+  });
 
   tabsEl.addEventListener("click", (e) => {
     const btn = e.target.closest("button[data-session]");
     if (!btn) return;
     activeSession = btn.dataset.session;
+    if (activeSession === "all") renderedBatches = BATCH_SIZE;
     tabsEl.querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
     render();
   });
