@@ -56,8 +56,8 @@
     "@type": "EducationEvent",
     "name": "1st International Conference on Bangla Language & Literature 2026 (ICBLL-2026)",
     "alternateName": "প্রথম আন্তর্জাতিক বাংলা ভাষা ও সাহিত্য সম্মেলন-২০২৬",
-    "startDate": "2026-11-27T09:00:00+06:00",
-    "endDate": "2026-11-28T17:00:00+06:00",
+    "startDate": "2026-11-27T08:00:00+06:00",
+    "endDate": "2026-11-27T21:00:00+06:00",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
@@ -96,38 +96,38 @@
   <div class="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8 py-3.5">
 
     <!-- Brand Identity (Clean borderless logo) -->
-    <a href="#home" class="flex items-center gap-3 sm:gap-3.5" aria-label="ICBLL-2026 Home">
+    <a href="#home" class="flex items-center gap-3 sm:gap-3.5 shrink-0" aria-label="ICBLL-2026 Home">
       <img src="assets/sust-logo.png" alt="SUST Logo" class="h-10 sm:h-11 w-auto object-contain shrink-0">
       <div>
-        <p class="font-display font-bold text-lg sm:text-xl leading-none text-slate-950" data-i18n="meta.conference_short"><span class="lang-bn">আইসিবিএলএল-২০২৬</span><span class="lang-en">ICBLL-2026</span></p>
-        <p class="text-xs font-bold mt-1 text-slate-900 hidden sm:block" data-i18n="hero.eyebrow"><span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Department of Bangla, SUST</span></p>
+        <p class="font-display font-bold text-lg sm:text-xl leading-none text-slate-950 whitespace-nowrap" data-i18n="meta.conference_short"><span class="lang-bn">আইসিবিএলএল-২০২৬</span><span class="lang-en">ICBLL-2026</span></p>
+        <p class="text-xs font-bold mt-1 text-slate-900 hidden sm:block whitespace-nowrap" data-i18n="hero.eyebrow"><span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Department of Bangla, SUST</span></p>
       </div>
     </a>
 
-    <!-- Desktop Nav — 5 Core Academic Items -->
-    <div class="hidden lg:flex items-center gap-7">
-      <a href="#about"      class="nav-link" data-i18n="nav.about"><span class="lang-bn">পরিচিতি</span><span class="lang-en">About</span></a>
-      <a href="#cfp"        class="nav-link" data-i18n="nav.cfp"><span class="lang-bn">প্রবন্ধ আহ্বান</span><span class="lang-en">Call for Papers</span></a>
-      <a href="#dates"      class="nav-link" data-i18n="nav.dates"><span class="lang-bn">গুরুত্বপূর্ণ তারিখ</span><span class="lang-en">Important Dates</span></a>
-      <a href="#speakers"   class="nav-link" data-i18n="nav.speakers"><span class="lang-bn">আলোচকবৃন্দ</span><span class="lang-en">Speakers</span></a>
-      <a href="#schedule"   class="nav-link" data-i18n="nav.schedule"><span class="lang-bn">কার্যক্রম</span><span class="lang-en">Programme</span></a>
+    <!-- Desktop Nav — Core Academic Items -->
+    <div class="hidden lg:flex items-center gap-5 xl:gap-6">
+      <a href="#about"       class="nav-link" data-i18n="nav.about"><span class="lang-bn">পরিচিতি</span><span class="lang-en">About</span></a>
+      <a href="#speakers"    class="nav-link" data-i18n="nav.speakers"><span class="lang-bn">আলোচকবৃন্দ</span><span class="lang-en">Speakers</span></a>
+      <a href="schedule.html" class="nav-link" data-i18n="nav.schedule"><span class="lang-bn">অনুষ্ঠানসূচি</span><span class="lang-en">Programme</span></a>
+      <a href="#downloads"   class="nav-link"><span class="lang-bn">প্রসিডিংস</span><span class="lang-en">Proceedings</span></a>
+      <a href="#sponsors"    class="nav-link"><span class="lang-bn">স্পন্সর</span><span class="lang-en">Sponsors</span></a>
     </div>
 
     <!-- Right Cluster: Language + Dual CTAs -->
-    <div class="flex items-center gap-2.5">
-      <div role="group" aria-label="Language selector" class="lang-switch">
+    <div class="flex items-center gap-2.5 shrink-0">
+      <div role="group" aria-label="Language selector" class="lang-switch shrink-0">
         <button id="lang-bn" type="button" aria-pressed="true"  class="lang-btn is-active">বাংলা</button>
         <button id="lang-en" type="button" aria-pressed="false" class="lang-btn">EN</button>
       </div>
 
       <a href="submission.html"
-         class="btn btn-sm sm:btn-md btn-green hidden sm:inline-flex">
-        <span class="lang-bn">সারসংক্ষেপ জমা দিন</span><span class="lang-en">Submit Abstract</span>
+         class="btn btn-sm sm:btn-md btn-green hidden sm:inline-flex whitespace-nowrap">
+        <span class="lang-bn">সারসংক্ষেপ জমা</span><span class="lang-en">Submit Abstract</span>
       </a>
 
       <a id="nav-cta-btn" href="registration.html"
-         class="btn btn-sm sm:btn-md btn-gold hidden sm:inline-flex">
-        <span class="lang-bn">নিবন্ধন করুন</span><span class="lang-en">Register</span>
+         class="btn btn-sm sm:btn-md btn-gold hidden sm:inline-flex whitespace-nowrap">
+        <span class="lang-bn">নিবন্ধন</span><span class="lang-en">Register</span>
       </a>
     </div>
 
@@ -146,10 +146,11 @@
     <a href="#cfp"          class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800" data-i18n="nav.cfp"><span class="lang-bn">প্রবন্ধ আহ্বান</span><span class="lang-en">Call for Papers</span></a>
     <a href="#dates"        class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800" data-i18n="nav.dates"><span class="lang-bn">গুরুত্বপূর্ণ তারিখ</span><span class="lang-en">Important Dates</span></a>
     <a href="#speakers"     class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800" data-i18n="nav.speakers"><span class="lang-bn">আলোচকবৃন্দ</span><span class="lang-en">Speakers</span></a>
-    <a href="#schedule"     class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800" data-i18n="nav.schedule"><span class="lang-bn">কার্যক্রম</span><span class="lang-en">Programme</span></a>
+    <a href="schedule.html" class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800" data-i18n="nav.schedule"><span class="lang-bn">পূর্ণাঙ্গ অনুষ্ঠানসূচি</span><span class="lang-en">Full Programme</span></a>
     <a href="#committees"   class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800" data-i18n="nav.committees"><span class="lang-bn">কমিটি</span><span class="lang-en">Committees</span></a>
-    <a href="#downloads"    class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800"><span class="lang-bn">ডাউনলোড</span><span class="lang-en">Downloads</span></a>
-    <a href="#travel"       class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800"><span class="lang-bn">সিলেট ভ্রমণ নির্দেশিকা</span><span class="lang-en">Sylhet Travel Guide</span></a>
+    <a href="#sponsors"     class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800"><span class="lang-bn">স্পন্সর ও সহযোগী</span><span class="lang-en">Sponsors &amp; Partners</span></a>
+    <a href="#downloads"    class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800"><span class="lang-bn">প্রসিডিংস ও ডাউনলোড</span><span class="lang-en">Proceedings & Downloads</span></a>
+    <a href="#travel"       class="py-2 text-sm font-semibold hover:text-[var(--forest-bright)] border-b border-slate-100 text-slate-800"><span class="lang-bn">সিলেটের দর্শনীয় স্থান</span><span class="lang-en">Sightseeing in Sylhet</span></a>
     <a href="registration.html" class="py-2 text-sm font-bold text-slate-900"><span class="lang-bn">নিবন্ধন পোর্টাল</span><span class="lang-en">Registration Portal</span></a>
   </nav>
 </nav>
@@ -163,27 +164,27 @@
   <div class="notice-bar py-2.5 px-4 border-b-2 border-amber-500">
     <div class="mx-auto max-w-7xl flex items-center gap-3">
       <span class="flex-shrink-0 text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-1 rounded bg-amber-500 text-white">
-        <span class="lang-bn">জরুরি বিজ্ঞপ্তি</span><span class="lang-en">Urgent Notice</span>
+        <span class="lang-bn">সম্মেলন প্রকাশনা</span><span class="lang-en">Official Release</span>
       </span>
       <div class="ticker-wrap">
         <div class="ticker-track text-xs font-semibold text-emerald-50">
           <span>
-            &nbsp;&nbsp;&nbsp;<span class="lang-bn">নিবন্ধনের বর্ধিত শেষ তারিখ: ০৫ নভেম্বর ২০২৬ (রাত ১১:৫৯ মিনিট)</span><span class="lang-en">Extended Registration Deadline: 05 Nov 2026 (11:59 PM)</span>
+            &nbsp;&nbsp;&nbsp;<span class="lang-bn">প্রথম আন্তর্জাতিক বাংলা ভাষা ও সাহিত্য সম্মেলন-২০২৬ (২৭ নভেম্বর) সফলভাবে সম্পন্ন হয়েছে</span><span class="lang-en">ICBLL-2026 successfully held on 27 November 2026 at SUST</span>
             &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;
-            <span class="lang-bn">বিকাশ মার্চেন্ট পেমেন্টের সুবিধার্থে সময়সীমা বৃদ্ধি করা হয়েছে</span><span class="lang-en">Deadline extended to facilitate bKash merchant payments</span>
+            <span class="lang-bn">১৫৬ পৃষ্ঠার অফিশিয়াল প্রসিডিংস (সার-সংক্ষেপ সংকলন) ও পূর্ণাঙ্গ অনুষ্ঠানসূচি এখন অনলাইনে উপলব্ধ</span><span class="lang-en">Official 156-page Proceedings (Abstract Book) &amp; full programme schedule are now online</span>
             &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;
-            <span class="lang-bn">অনলাইন নিবন্ধন ও ফি পরিশোধ পোর্টাল সক্রিয় রয়েছে</span><span class="lang-en">Online registration & fee payment portal is active</span>
+            <span class="lang-bn">১৩টি প্যারালাল সেশনে বাংলাদেশ, ভারত ও শ্রীলঙ্কার ১২৬টি প্রবন্ধ উপস্থাপিত</span><span class="lang-en">126 research papers presented across 13 parallel sessions by scholars from Bangladesh, India &amp; Sri Lanka</span>
             &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;
-            <span class="lang-bn">গৃহীত সার-সংক্ষেপের সংশোধিত কপি জমাদান ও নিবন্ধন একই সময়ে সম্পন্ন করতে হবে</span><span class="lang-en">Revised abstract submission and registration to be completed within this period</span>&nbsp;&nbsp;&nbsp;
+            <span class="lang-bn">পূর্ণাঙ্গ গবেষণাপত্র জমাদানের সময়সীমা: ২৭ নভেম্বর ২০২৬ – ১৪ জানুয়ারি ২০২৭</span><span class="lang-en">Full paper submission window: 27 Nov 2026 – 14 Jan 2027</span>&nbsp;&nbsp;&nbsp;
           </span>
           <span>
-            &nbsp;&nbsp;&nbsp;<span class="lang-bn">নিবন্ধনের বর্ধিত শেষ তারিখ: ০৫ নভেম্বর ২০২৬ (রাত ১১:৫৯ মিনিট)</span><span class="lang-en">Extended Registration Deadline: 05 Nov 2026 (11:59 PM)</span>
+            &nbsp;&nbsp;&nbsp;<span class="lang-bn">প্রথম আন্তর্জাতিক বাংলা ভাষা ও সাহিত্য সম্মেলন-২০২৬ (২৭ নভেম্বর) সফলভাবে সম্পন্ন হয়েছে</span><span class="lang-en">ICBLL-2026 successfully held on 27 November 2026 at SUST</span>
             &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;
-            <span class="lang-bn">বিকাশ মার্চেন্ট পেমেন্টের সুবিধার্থে সময়সীমা বৃদ্ধি করা হয়েছে</span><span class="lang-en">Deadline extended to facilitate bKash merchant payments</span>
+            <span class="lang-bn">১৫৬ পৃষ্ঠার অফিশিয়াল প্রসিডিংস (সার-সংক্ষেপ সংকলন) ও পূর্ণাঙ্গ অনুষ্ঠানসূচি এখন অনলাইনে উপলব্ধ</span><span class="lang-en">Official 156-page Proceedings (Abstract Book) &amp; full programme schedule are now online</span>
             &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;
-            <span class="lang-bn">অনলাইন নিবন্ধন ও ফি পরিশোধ পোর্টাল সক্রিয় রয়েছে</span><span class="lang-en">Online registration & fee payment portal is active</span>
+            <span class="lang-bn">১৩টি প্যারালাল সেশনে বাংলাদেশ, ভারত ও শ্রীলঙ্কার ১২৬টি প্রবন্ধ উপস্থাপিত</span><span class="lang-en">126 research papers presented across 13 parallel sessions by scholars from Bangladesh, India &amp; Sri Lanka</span>
             &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;
-            <span class="lang-bn">গৃহীত সার-সংক্ষেপের সংশোধিত কপি জমাদান ও নিবন্ধন একই সময়ে সম্পন্ন করতে হবে</span><span class="lang-en">Revised abstract submission and registration to be completed within this period</span>&nbsp;&nbsp;&nbsp;
+            <span class="lang-bn">পূর্ণাঙ্গ গবেষণাপত্র জমাদানের সময়সীমা: ২৭ নভেম্বর ২০২৬ – ১৪ জানুয়ারি ২০২৭</span><span class="lang-en">Full paper submission window: 27 Nov 2026 – 14 Jan 2027</span>&nbsp;&nbsp;&nbsp;
           </span>
         </div>
       </div>
@@ -200,7 +201,7 @@
       <div>
         <div class="h-rise d1">
           <span class="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider bg-emerald-50 text-slate-900 border border-emerald-300"
-                data-i18n="hero.badge"><span class="lang-bn">আন্তর্জাতিক সম্মেলন</span><span class="lang-en">International Conference</span></span>
+                data-i18n="hero.badge"><span class="lang-bn">আন্তর্জাতিক সম্মেলন · সফলভাবে সম্পন্ন</span><span class="lang-en">International Conference · Completed</span></span>
         </div>
 
         <h1 id="hero-title"
@@ -214,7 +215,7 @@
         <div class="h-rise d3 mt-6 flex flex-wrap gap-3">
           <span class="info-chip">
             <i data-lucide="calendar" class="w-4 h-4 text-amber-600"></i>
-            <span data-i18n="hero.date_label"><span class="lang-bn">২৭ নভেম্বর ২০২৬ (সকাল ৭:০০ – রাত ৯:০০)</span><span class="lang-en">27 November 2026 (7:00 AM – 9:00 PM)</span></span>
+            <span data-i18n="hero.date_label"><span class="lang-bn">২৭ নভেম্বর ২০২৬ (সকাল ৮:০০ – রাত ৯:০০)</span><span class="lang-en">27 November 2026 (8:00 AM – 9:00 PM)</span></span>
           </span>
           <span class="info-chip">
             <i data-lucide="map-pin" class="w-4 h-4 text-slate-900"></i>
@@ -230,25 +231,26 @@
 
         <div class="h-rise d5 mt-6 flex flex-wrap gap-3">
           <a id="hero-cta-primary"
-             href="#"
+             href="downloads/abstract_book_icbll_2026.pdf"
              target="_blank" rel="noopener noreferrer"
              class="btn btn-lg btn-green"
-             style="background:#006a4e !important; color:#ffffff !important; box-shadow:0 4px 16px rgba(0,106,78,0.35);"
-             data-i18n="hero.cta_primary"><span class="lang-bn">সারসংক্ষেপ জমা দিন</span><span class="lang-en">Submit an Abstract</span><i data-lucide="external-link" class="w-4 h-4"></i>
+             style="background:#006a4e !important; color:#ffffff !important; box-shadow:0 4px 16px rgba(0,106,78,0.35);">
+            <i data-lucide="book-open" class="w-4 h-4"></i>
+            <span class="lang-bn">প্রসিডিংস দেখুন (PDF)</span><span class="lang-en">View Proceedings (PDF)</span>
           </a>
-          <a href="registration.html"
+          <a href="schedule.html"
              class="btn btn-lg btn-gold">
-            <i data-lucide="credit-card" class="w-4 h-4"></i>
-            <span class="lang-bn">নিবন্ধন ও ফি পোর্টাল</span><span class="lang-en">Registration & Fee Portal</span>
+            <i data-lucide="calendar-days" class="w-4 h-4"></i>
+            <span class="lang-bn">পূর্ণাঙ্গ অনুষ্ঠানসূচি</span><span class="lang-en">Programme Schedule</span>
           </a>
           <a href="#dates"
              class="btn btn-lg btn-outline"
-             data-i18n="hero.cta_secondary"><span class="lang-bn">গুরুত্বপূর্ণ তারিখ দেখুন</span><span class="lang-en">View Important Dates</span></a>
+             data-i18n="hero.cta_secondary"><span class="lang-bn">পূর্ণাঙ্গ প্রবন্ধ জমা: ১৪ জানুয়ারি ২০২৭</span><span class="lang-en">Full Paper: 14 Jan 2027</span></a>
         </div>
       </div>
 
-      <!-- Right: Stats + Countdown Card -->
-      <aside aria-label="Conference facts and countdown">
+      <!-- Right: Stats + Conference Summary Card -->
+      <aside aria-label="Conference facts and highlights">
 
         <div class="grid grid-cols-3 gap-3 h-rise d2">
           <div class="hero-stat-card">
@@ -260,31 +262,33 @@
             <div class="hero-stat-lbl" data-i18n="hero.stat_tracks_lbl"><span class="lang-bn">গবেষণা ক্ষেত্রসমূহ</span><span class="lang-en">Research Fields</span></div>
           </div>
           <div class="hero-stat-card">
-            <div class="hero-stat-num" data-i18n="hero.stat_global_num"><span class="lang-bn">২</span><span class="lang-en">2</span></div>
+            <div class="hero-stat-num" data-i18n="hero.stat_global_num"><span class="lang-bn">৩</span><span class="lang-en">3</span></div>
             <div class="hero-stat-lbl" data-i18n="hero.stat_global_lbl"><span class="lang-bn">অংশগ্রহণকারী দেশ</span><span class="lang-en">Countries Represented</span></div>
           </div>
         </div>
 
         <div class="h-rise d3 mt-5 rounded-2xl border border-slate-300 p-6 bg-white shadow-md">
-          <p class="text-center text-xs font-extrabold uppercase tracking-widest mb-4 text-slate-900"
-             style="letter-spacing:0.18em;"
-             data-i18n="countdown.intro"><span class="lang-bn">সম্মেলন শুরু হবে</span><span class="lang-en">Conference begins in</span></p>
+          <p class="text-center text-xs font-extrabold uppercase tracking-widest mb-4 text-emerald-800 flex items-center justify-center gap-1.5"
+             style="letter-spacing:0.14em;">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-700"></i>
+            <span class="lang-bn">সম্মেলন সফলভাবে সম্পন্ন · ২৭ নভেম্বর ২০২৬</span><span class="lang-en">Successfully Completed · 27 Nov 2026</span>
+          </p>
           <div class="grid grid-cols-4 gap-2">
             <div class="cd-cell green">
-              <span id="cd-days" class="cd-num">00</span>
-              <span class="cd-lbl" data-i18n="countdown.days"><span class="lang-bn">দিন</span><span class="lang-en">Days</span></span>
+              <span class="cd-num"><span class="lang-bn">১৭১</span><span class="lang-en">171</span></span>
+              <span class="cd-lbl"><span class="lang-bn">প্রাপ্ত প্রবন্ধ</span><span class="lang-en">Received</span></span>
             </div>
             <div class="cd-cell">
-              <span id="cd-hours" class="cd-num">00</span>
-              <span class="cd-lbl" data-i18n="countdown.hours"><span class="lang-bn">ঘণ্টা</span><span class="lang-en">Hrs</span></span>
+              <span class="cd-num"><span class="lang-bn">১২৬</span><span class="lang-en">126</span></span>
+              <span class="cd-lbl"><span class="lang-bn">উপস্থাপিত</span><span class="lang-en">Presented</span></span>
             </div>
             <div class="cd-cell">
-              <span id="cd-mins" class="cd-num">00</span>
-              <span class="cd-lbl" data-i18n="countdown.mins"><span class="lang-bn">মিনিট</span><span class="lang-en">Min</span></span>
+              <span class="cd-num"><span class="lang-bn">১৩</span><span class="lang-en">13</span></span>
+              <span class="cd-lbl"><span class="lang-bn">সেশন</span><span class="lang-en">Sessions</span></span>
             </div>
             <div class="cd-cell">
-              <span id="cd-secs" class="cd-num">00</span>
-              <span class="cd-lbl" data-i18n="countdown.secs"><span class="lang-bn">সেকেন্ড</span><span class="lang-en">Sec</span></span>
+              <span class="cd-num"><span class="lang-bn">৩</span><span class="lang-en">3</span></span>
+              <span class="cd-lbl"><span class="lang-bn">দেশ</span><span class="lang-en">Countries</span></span>
             </div>
           </div>
 
@@ -343,7 +347,7 @@
 <p class="leading-relaxed" style="color:var(--ink-light);"><span class="lang-bn">ঐতিহাসিকভাবেই সিলেট অঞ্চল সাহিত্য, সংস্কৃতি ও মুক্তচিন্তা চর্চার এক উর্বর ভূমি। শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের (শাবিপ্রবি) বাংলা বিভাগ দেশ-বিদেশের গবেষক ও শিক্ষাবিদদের 'প্রথম আন্তর্জাতিক বাংলা ভাষা ও সাহিত্য সম্মেলন-২০২৬ (ICBLL-2026)'-এ সাদর আমন্ত্রণ জানাচ্ছে।</span><span class="lang-en">Historically, the Sylhet region has been a fertile ground for literature, culture, and free thought. The Department of Bangla at Shahjalal University of Science and Technology (SUST) cordially invites academicians, researchers, and scholars to the 1st International Conference on Bangla Language & Literature 2026 (ICBLL-2026).</span></p>
 <p class="leading-relaxed mt-4" style="color:var(--ink-light);"><span class="lang-bn"><strong>কাজী নজরুল ইসলাম</strong> ১৯২৬ খ্রিস্টাব্দে সিলেট আগমন করেছিলেন। ঢাকায় ১৯২৬ খ্রিস্টাব্দে প্রতিষ্ঠিত হয়েছিল প্রগতিশীল মুসলমানদের সংগঠন <strong>মুসলিম সাহিত্য সমাজ</strong>। এই সংগঠনের মোটো ছিল <strong>জ্ঞান যেখানে সীমাবদ্ধ, বুদ্ধি সেখানে আড়ষ্ট, মুক্তি সেখানে অসম্ভব</strong>। বুদ্ধির মুক্তি আন্দোলনের এই সংগঠনের <strong>শিখা</strong> নামে একটি পত্রিকা বের হয়েছিল। গত শতকের বিশের দশকে এ সংগঠন মুসলমানদের জ্ঞানচর্চা, নারী শিক্ষা ও জীবনভাবনায় ব্যাপক সাড়া জাগিয়েছিল। যার সাথে কাজী নজরুল ইসলামেরও আত্মিক সংযোগ ছিল। নজরুলও ছিলেন উক্ত সময়ে মুসলমানদের সম্ভাবনার কান্ডারী। আর এ কারণে এক শতাব্দী পরে এসেও আমরা মুক্তিকামী প্রগতিশীল মুক্তবুদ্ধির মানুষদের স্মরণ করতে পেরে আনন্দ বোধ করছি।</span><span class="lang-en"><strong>Kazi Nazrul Islam</strong> visited Sylhet in 1926. In the same year, the progressive Muslim organization, <strong>Muslim Sahitya Samaj</strong>, was established in Dhaka. The organization's motto was: <strong>Where knowledge is restricted, intellect is clouded, and emancipation is impossible.</strong> A journal named <strong>Shikha</strong> was published by this organization as part of the intellectual emancipation movement. During the 1920s, this movement generated a massive awakening among Muslims regarding the pursuit of knowledge, women's education, and the broader philosophy of life—a movement with which Kazi Nazrul Islam shared a profound spiritual connection. Nazrul was also a vanguard for the potential of Muslims during that era. It is for this reason that, even after a century, we are profoundly delighted to commemorate these progressive, free-thinking, and freedom-seeking individuals.</span></p>
 
-<p class="leading-relaxed" style="color:var(--ink-light);"><span class="lang-bn">এবারের সম্মেলনের মূল প্রতিপাদ্য: <strong>শতবর্ষে মুসলিম সাহিত্য সমাজ ও সিলেটে নজরুল: মুক্তচিন্তা ও দ্রোহের উত্তরাধিকার</strong>। এই আয়োজন বাংলাদেশ, ভারতসহ বিশ্বের অন্যান্য দেশের গবেষকদের মধ্যে বিদ্যায়তনিক ভাববিনিময়, গবেষণা-ভাবনা আদান-প্রদান ও প্রাতিষ্ঠানিক মেলবন্ধনের এক অনন্য ক্ষেত্র উন্মোচন করবে।</span><span class="lang-en">Focusing on the theme The Centenary of the Muslim Sahitya Samaj and Nazrul in Sylhet: The Legacy of Intellectual Freedom and Resistance, the conference creates a unique platform for academic exchange, research collaboration, and institutional networking among scholars from Bangladesh, India, and across the globe.</span></p>
+<p class="leading-relaxed" style="color:var(--ink-light);"><span class="lang-bn">এবারের সম্মেলনের মূল প্রতিপাদ্য: <strong>শতবর্ষে মুসলিম সাহিত্য সমাজ ও সিলেটে নজরুল: মুক্তচিন্তা ও দ্রোহের উত্তরাধিকার</strong>। এই আয়োজন বাংলাদেশ, ভারত ও শ্রীলঙ্কাসহ বিশ্বের বিভিন্ন দেশের গবেষকদের মধ্যে বিদ্যায়তনিক ভাববিনিময়, গবেষণা-ভাবনা আদান-প্রদান ও প্রাতিষ্ঠানিক মেলবন্ধনের এক অনন্য ক্ষেত্র উন্মোচন করেছে।</span><span class="lang-en">Focusing on the theme The Centenary of the Muslim Sahitya Samaj and Nazrul in Sylhet: The Legacy of Intellectual Freedom and Resistance, the conference created a unique platform for academic exchange, research collaboration, and institutional networking among scholars from Bangladesh, India, and Sri Lanka.</span></p>
 <p class="leading-relaxed" style="color:var(--ink-light);"><span class="lang-bn">সম্মেলনে ভাষা, সাহিত্য, সংস্কৃতি, সামাজিক রূপান্তর ও পরিবেশসহ ৬টি নির্দিষ্ট ক্ষেত্রে গবেষণা প্রবন্ধ উপস্থাপন করা হবে। শাবিপ্রবির সেন্ট্রাল অডিটোরিয়ামে দিনব্যাপী এই আয়োজনটি নিবিড় জ্ঞানচর্চা ও নতুন চিন্তার আদান-প্রদানের এক অনন্য মঞ্চ হয়ে উঠবে। উপস্থাপিত নির্বাচিত প্রবন্ধসমূহ পিয়ার-রিভিউ-এর মাধ্যমে জার্নাল হিসেবে প্রকাশের জন্য বিবেচিত হবে।</span><span class="lang-en">The conference features six distinct thematic tracks spanning language, literature, culture, social transformation, nature, and environment. Hosted at the Central Auditorium of SUST, this day-long event will serve as a vibrant platform for rigorous scholarship and intellectual exchange. Selected research papers presented at the conference will be considered for publication in peer-reviewed conference proceedings.</span></p>
       </div>
 
@@ -617,9 +621,9 @@
       <div id="speakers-grid" class="reveal mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
         
         <!-- Theme Speaker -->
-        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors">
+        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="0">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_1_v2.jpg" alt="Speaker 1" class="w-full h-full object-cover"  />
+            <img src="assets/images/speakers/speaker_1_v2.jpg" alt="Prof. Dr. Syed Azizul Huq" class="w-full h-full object-cover" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">প্রফেসর ড. সৈয়দ আজিজুল হক</span><span class="lang-en">Prof. Dr. Syed Azizul Huq</span>
@@ -628,42 +632,42 @@
             <span class="lang-bn">মুখ্য আলোচক</span><span class="lang-en">Conference Theme Speaker</span>
           </p>
           <p class="text-xs font-semibold mt-1.5 text-slate-900">
-            <span class="lang-bn">বাংলা বিভাগ, ঢাকা বিশ্ববিদ্যালয়</span><span class="lang-en">Dept. of Bangla, University of Dhaka</span>
+            <span class="lang-bn">অধ্যাপক (অবসরপ্রাপ্ত), বাংলা বিভাগ, ঢাকা বিশ্ববিদ্যালয়</span><span class="lang-en">Professor (Retired), Dept. of Bangla, University of Dhaka</span>
           </p>
           <div class="mt-4 pt-4 border-t border-slate-100 flex justify-center">
-            <a href="#" onclick="alert('খুব শীঘ্রই বিস্তারিত প্রোফাইল যুক্ত করা হবে।\n\nDetailed profile will be updated soon.'); return false;" class="text-xs font-bold text-slate-900 hover:text-slate-900 flex items-center gap-1 transition-colors">
+            <button type="button" class="speaker-profile-btn text-xs font-bold text-slate-900 hover:text-emerald-800 flex items-center gap-1 transition-colors" data-speaker-id="0">
               <span class="lang-bn">প্রোফাইল দেখুন</span><span class="lang-en">View Profile</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
+            </button>
           </div>
         </article>
 
-        <!-- Virtual Speaker -->
-        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors">
+        <!-- Guest of Honour & Keynote Speaker -->
+        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="1">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_3_v2.png" alt="Speaker 3" class="w-full h-full object-cover"  />
+            <img src="assets/images/speakers/speaker_3_v2.png" alt="Prof. Dr. Barunkumar Chakraborty" class="w-full h-full object-cover" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">প্রফেসর ড. বরুণকুমার চক্রবর্তী</span><span class="lang-en">Prof. Dr. Barunkumar Chakraborty</span>
           </h3>
           <p class="text-xs font-bold mt-1 text-emerald-700 mb-1">
-            <span class="lang-bn">ভার্চুয়াল বক্তা</span><span class="lang-en">Virtual Speaker</span>
+            <span class="lang-bn">বিশেষ অতিথি ও মূল বক্তা</span><span class="lang-en">Guest of Honour &amp; Keynote Speaker</span>
           </p>
           <p class="text-xs font-semibold mt-1.5 text-slate-900">
-            <span class="lang-bn">সাবেক বিভাগীয় প্রধান, লোকসংস্কৃতি বিভাগ, কল্যাণী বিশ্ববিদ্যালয়, ভারত</span><span class="lang-en">Former Head, Dept. of Folklore, Kalyani University, India</span>
+            <span class="lang-bn">ইমেরিটাস অধ্যাপক, রবীন্দ্রভারতী বিশ্ববিদ্যালয়, কলকাতা, ভারত</span><span class="lang-en">Professor Emeritus, Rabindra Bharati University, Kolkata, India</span>
           </p>
           <div class="mt-4 pt-4 border-t border-slate-100 flex justify-center">
-            <a href="#" onclick="alert('খুব শীঘ্রই বিস্তারিত প্রোফাইল যুক্ত করা হবে।\n\nDetailed profile will be updated soon.'); return false;" class="text-xs font-bold text-slate-900 hover:text-slate-900 flex items-center gap-1 transition-colors">
+            <button type="button" class="speaker-profile-btn text-xs font-bold text-slate-900 hover:text-emerald-800 flex items-center gap-1 transition-colors" data-speaker-id="1">
               <span class="lang-bn">প্রোফাইল দেখুন</span><span class="lang-en">View Profile</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
+            </button>
           </div>
         </article>
 
         <!-- Keynote 1 -->
-        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors">
+        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="2">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_2.png" alt="Speaker 2" class="w-full h-full object-cover"  />
+            <img src="assets/images/speakers/speaker_2.png" alt="Prof. Dr. Mohammad Azam" class="w-full h-full object-cover" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">প্রফেসর ড. মোহাম্মদ আজম</span><span class="lang-en">Prof. Dr. Mohammad Azam</span>
@@ -672,20 +676,20 @@
             <span class="lang-bn">মূল প্রবন্ধ উপস্থাপক</span><span class="lang-en">Keynote Speaker</span>
           </p>
           <p class="text-xs font-semibold mt-1.5 text-slate-900">
-            <span class="lang-bn">বাংলা বিভাগ, ঢাকা বিশ্ববিদ্যালয় ও মহাপরিচালক, বাংলা একাডেমি</span><span class="lang-en">Dept. of Bangla, University of Dhaka & DG, Bangla Academy</span>
+            <span class="lang-bn">অধ্যাপক, বাংলা বিভাগ, ঢাকা বিশ্ববিদ্যালয় ও মহাপরিচালক, বাংলা একাডেমি</span><span class="lang-en">Professor, Dept. of Bangla, University of Dhaka &amp; DG, Bangla Academy</span>
           </p>
           <div class="mt-4 pt-4 border-t border-slate-100 flex justify-center">
-            <a href="#" onclick="alert('খুব শীঘ্রই বিস্তারিত প্রোফাইল যুক্ত করা হবে।\n\nDetailed profile will be updated soon.'); return false;" class="text-xs font-bold text-slate-900 hover:text-slate-900 flex items-center gap-1 transition-colors">
+            <button type="button" class="speaker-profile-btn text-xs font-bold text-slate-900 hover:text-emerald-800 flex items-center gap-1 transition-colors" data-speaker-id="2">
               <span class="lang-bn">প্রোফাইল দেখুন</span><span class="lang-en">View Profile</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
+            </button>
           </div>
         </article>
 
         <!-- Keynote 2 -->
-        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors">
+        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="3">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_5_v2.png" alt="Speaker 5" class="w-full h-full object-cover"  />
+            <img src="assets/images/speakers/speaker_5_v2.png" alt="Prof. Dr. Sumita Chakraborty" class="w-full h-full object-cover" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">প্রফেসর ড. সুমিতা চক্রবর্তী</span><span class="lang-en">Prof. Dr. Sumita Chakraborty</span>
@@ -694,20 +698,20 @@
             <span class="lang-bn">মূল প্রবন্ধ উপস্থাপক</span><span class="lang-en">Keynote Speaker</span>
           </p>
           <p class="text-xs font-semibold mt-1.5 text-slate-900">
-            <span class="lang-bn">বর্ধমান বিশ্ববিদ্যালয়, ভারত</span><span class="lang-en">Burdwan University, India</span>
+            <span class="lang-bn">অধ্যাপক (অবসরপ্রাপ্ত), বাংলা বিভাগ, বর্ধমান বিশ্ববিদ্যালয়, ভারত</span><span class="lang-en">Professor (Retired), Dept. of Bengali, University of Burdwan, India</span>
           </p>
           <div class="mt-4 pt-4 border-t border-slate-100 flex justify-center">
-            <a href="#" onclick="alert('খুব শীঘ্রই বিস্তারিত প্রোফাইল যুক্ত করা হবে।\n\nDetailed profile will be updated soon.'); return false;" class="text-xs font-bold text-slate-900 hover:text-slate-900 flex items-center gap-1 transition-colors">
+            <button type="button" class="speaker-profile-btn text-xs font-bold text-slate-900 hover:text-emerald-800 flex items-center gap-1 transition-colors" data-speaker-id="3">
               <span class="lang-bn">প্রোফাইল দেখুন</span><span class="lang-en">View Profile</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
+            </button>
           </div>
         </article>
 
         <!-- Keynote 3 -->
-        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors">
+        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="4">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_4.png" alt="Speaker 4" class="w-full h-full object-cover"  />
+            <img src="assets/images/speakers/speaker_4.png" alt="Prof. Dr. Bela Das" class="w-full h-full object-cover" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">প্রফেসর ড. বেলা দাস</span><span class="lang-en">Prof. Dr. Bela Das</span>
@@ -716,37 +720,35 @@
             <span class="lang-bn">মূল প্রবন্ধ উপস্থাপক</span><span class="lang-en">Keynote Speaker</span>
           </p>
           <p class="text-xs font-semibold mt-1.5 text-slate-900">
-            <span class="lang-bn">বাংলা বিভাগ, আসাম বিশ্ববিদ্যালয়, ভারত</span><span class="lang-en">Dept. of Bangla, Assam University, India</span>
+            <span class="lang-bn">অধ্যাপক, বাংলা বিভাগ, আসাম বিশ্ববিদ্যালয়, শিলচর, ভারত</span><span class="lang-en">Professor, Dept. of Bengali, Assam University, Silchar, India</span>
           </p>
           <div class="mt-4 pt-4 border-t border-slate-100 flex justify-center">
-            <a href="#" onclick="alert('খুব শীঘ্রই বিস্তারিত প্রোফাইল যুক্ত করা হবে।\n\nDetailed profile will be updated soon.'); return false;" class="text-xs font-bold text-slate-900 hover:text-slate-900 flex items-center gap-1 transition-colors">
+            <button type="button" class="speaker-profile-btn text-xs font-bold text-slate-900 hover:text-emerald-800 flex items-center gap-1 transition-colors" data-speaker-id="4">
               <span class="lang-bn">প্রোফাইল দেখুন</span><span class="lang-en">View Profile</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
+            </button>
           </div>
         </article>
-      
 
-
-        <!-- Honored Guest -->
-        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors">
+        <!-- Guest of Honour -->
+        <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="5">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_6.png" alt="Speaker 6" class="w-full h-full object-cover"  />
+            <img src="assets/images/speakers/speaker_6.png" alt="Khilkhil Kazi" class="w-full h-full object-cover" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">খিলখিল কাজী</span><span class="lang-en">Khilkhil Kazi</span>
           </h3>
           <p class="text-xs font-bold mt-1 text-emerald-700 mb-1">
-            <span class="lang-bn">সম্মানিত অতিথি</span><span class="lang-en">Honored Guest</span>
+            <span class="lang-bn">বিশেষ অতিথি</span><span class="lang-en">Guest of Honour</span>
           </p>
           <p class="text-xs font-semibold mt-1.5 text-slate-900">
-            <span class="lang-bn">প্রখ্যাত সঙ্গীত শিল্পী ও নজরুল-নাতনি</span><span class="lang-en">Renowned Artist & Nazrul's Granddaughter</span>
+            <span class="lang-bn">প্রখ্যাত সংগীতশিল্পী, সাংস্কৃতিক সংগঠক ও নজরুল-নাতনি</span><span class="lang-en">Renowned Artist, Cultural Organiser &amp; Nazrul's Granddaughter</span>
           </p>
           <div class="mt-4 pt-4 border-t border-slate-100 flex justify-center">
-            <a href="#" onclick="alert('খুব শীঘ্রই বিস্তারিত প্রোফাইল যুক্ত করা হবে।\n\nDetailed profile will be updated soon.'); return false;" class="text-xs font-bold text-slate-900 hover:text-slate-900 flex items-center gap-1 transition-colors">
+            <button type="button" class="speaker-profile-btn text-xs font-bold text-slate-900 hover:text-emerald-800 flex items-center gap-1 transition-colors" data-speaker-id="5">
               <span class="lang-bn">প্রোফাইল দেখুন</span><span class="lang-en">View Profile</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
+            </button>
           </div>
         </article>
       </div>
@@ -798,17 +800,76 @@
         <h2 id="schedule-heading" class="font-display mt-2 text-3xl sm:text-4xl font-bold section-heading text-slate-950" data-i18n="nav.schedule"><span class="lang-bn">কার্যক্রম</span><span class="lang-en">Programme</span></h2>
         <span class="section-rule centered"></span>
         <p class="mt-5 text-base font-medium leading-relaxed text-slate-700">
-          <span class="lang-bn">২৭ নভেম্বর ২০২৬ (সকাল ৭:০০ – রাত ৯:০০): আন্তর্জাতিক সম্মেলনের পূর্ণাঙ্গ কার্যসূচি।</span><span class="lang-en">27 November 2026 (7:00 AM – 9:00 PM): Complete schedule of the international conference.</span>
+          <span class="lang-bn">২৭ নভেম্বর ২০২৬ (সকাল ৮:০০ – রাত ৯:০০): আন্তর্জাতিক সম্মেলনের পূর্ণাঙ্গ কার্যসূচি।</span><span class="lang-en">27 November 2026 (8:00 AM – 9:00 PM): Complete schedule of the international conference.</span>
         </p>
       </div>
 
-      <div class="reveal mt-10 max-w-2xl mx-auto">
-        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-8 text-center shadow-sm">
-          <div class="inline-flex items-center justify-center w-12 h-12 bg-amber-100 text-amber-700 rounded-full mb-4">
-            <i data-lucide="clock" class="w-6 h-6"></i>
+      <div class="reveal mt-10 max-w-4xl mx-auto space-y-4">
+        <div class="schedule-row">
+          <span class="schedule-time">8:00 – 8:45 AM</span>
+          <div class="flex-1">
+            <span class="badge badge-break mb-1"><span class="lang-bn">নিবন্ধন ও নাশতা</span><span class="lang-en">Registration</span></span>
+            <h3 class="font-bold text-slate-950 text-base"><span class="lang-bn">নিবন্ধন, কনফারেন্স কিট সংগ্রহ ও সকালের নাশতা</span><span class="lang-en">Registration, Collection of Conference Kits and Breakfast</span></h3>
+            <p class="text-xs text-slate-600 mt-0.5"><span class="lang-bn">ভেন্যু: সেন্ট্রাল অডিটোরিয়াম, শাবিপ্রবি</span><span class="lang-en">Venue: Central Auditorium, SUST</span></p>
           </div>
-          <h3 class="text-xl font-bold text-amber-900 mb-2"><span class="lang-bn">সময়সূচী পরে আপডেট করা হবে</span><span class="lang-en">Schedule will be updated soon</span></h3>
-          <p class="text-amber-700/80 font-medium text-sm"><span class="lang-bn">সম্মেলনের বিস্তারিত অধিবেশন-পরিকল্পনা, আলোচকদের সময়সূচি এবং অন্যান্য আনুষঙ্গিক কার্যক্রমের রূপরেখা শীঘ্রই এখানে প্রকাশ করা হবে।</span><span class="lang-en">Detailed session plans, speaker schedules, and full event timelines will be published in this section shortly.</span></p>
+        </div>
+
+        <div class="schedule-row border-emerald-200">
+          <span class="schedule-time">9:00 – 11:00 AM</span>
+          <div class="flex-1">
+            <span class="badge badge-plenary mb-1"><span class="lang-bn">উদ্বোধনী অধিবেশন</span><span class="lang-en">Inaugural Ceremony</span></span>
+            <h3 class="font-bold text-slate-950 text-base"><span class="lang-bn">উদ্বোধনী অনুষ্ঠান ও অতিথিদের বক্তৃতা</span><span class="lang-en">Inaugural Ceremony &amp; Distinguished Addresses</span></h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+              <span class="lang-bn">স্বাগত বক্তব্য (ড. মো. ফয়জুল হক), বিশেষ অতিথি খিলখিল কাজী ও ড. বরুণকুমার চক্রবর্তী, মূল বিষয়বক্তা ড. সৈয়দ আজিজুল হক, বিশেষ অতিথি ড. মোহাম্মদ আজম ও উপ-উপাচার্য ড. জি এম রবিউল ইসলাম, এবং প্রধান অতিথি উপাচার্য ড. মো. খায়রুল ইসলাম।</span>
+              <span class="lang-en">Addresses by Chief Guest VC Prof. Dr. Md. Khairul Islam, Guests of Honour Khilkhil Kazi &amp; Dr. Barunkumar Chakraborty, Conference Theme Speaker Dr. Syed Azizul Huq, Special Guests, and Convener Prof. Dr. Md. Rejaul Islam.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="schedule-row border-amber-200">
+          <span class="schedule-time">11:16 AM – 12:45 PM</span>
+          <div class="flex-1">
+            <span class="badge badge-keynote mb-1"><span class="lang-bn">মূল প্রবন্ধ অধিবেশন</span><span class="lang-en">Keynote Session</span></span>
+            <h3 class="font-bold text-slate-950 text-base"><span class="lang-bn">মূল প্রবন্ধ উপস্থাপনা ও আলোচনা</span><span class="lang-en">Keynote Talks (Chair: Prof. Mohammad Jasim Uddin)</span></h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+              <span class="lang-bn">বক্তা: ড. বেলা দাস (আসাম বিশ্ববিদ্যালয়, ভারত), ড. সুমিতা চক্রবর্তী (বর্ধমান বিশ্ববিদ্যালয়, ভারত) এবং ড. মোহাম্মদ আজম (ঢাকা বিশ্ববিদ্যালয় ও মহাপরিচালক, বাংলা একাডেমি)।</span>
+              <span class="lang-en">Keynote speakers: Dr. Bela Das (Assam University, India), Dr. Sumita Chakrabarti (University of Burdwan, India), and Dr. Mohammad Azam (University of Dhaka &amp; DG, Bangla Academy).</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="schedule-row border-sky-200 bg-sky-50/40">
+          <span class="schedule-time">2:31 – 4:30 PM</span>
+          <div class="flex-1">
+            <span class="badge badge-paper mb-1"><span class="lang-bn">১৩টি প্যারালাল সেশন · ১২৬টি প্রবন্ধ</span><span class="lang-en">13 Parallel Sessions · 126 Papers</span></span>
+            <h3 class="font-bold text-slate-950 text-base"><span class="lang-bn">একযোগে পরিচালিত প্যারালাল সেশনসমূহ (সেশন ০১–১৩)</span><span class="lang-en">Simultaneous Parallel Sessions (Sessions 01–13)</span></h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+              <span class="lang-bn">একাডেমিক ভবন ডি ও নিউ সোশ্যাল সায়েন্স বিল্ডিংয়ের ১৩টি কক্ষে একযোগে বাংলা ও ইংরেজি মাধ্যমে ১২৬টি গবেষণা প্রবন্ধ উপস্থাপন।</span>
+              <span class="lang-en">126 research papers presented simultaneously across 13 rooms in Academic Building D and New Social Science Building.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="schedule-row">
+          <span class="schedule-time">5:30 – 9:00 PM</span>
+          <div class="flex-1">
+            <span class="badge badge-cultural mb-1"><span class="lang-bn">সমাপনী, সাংস্কৃতিক ও গালা ডিনার</span><span class="lang-en">Closing, Cultural &amp; Dinner</span></span>
+            <h3 class="font-bold text-slate-950 text-base"><span class="lang-bn">সমাপনী অধিবেশন (৫:৩০–৬:৩০), সাংস্কৃতিক অনুষ্ঠান (৬:৩১–৭:৪৫) ও গালা ডিনার (৮:০০–৯:০০)</span><span class="lang-en">Closing Session (5:30–6:30 PM), Cultural Programme (6:31–7:45 PM) &amp; Gala Dinner (8:00–9:00 PM)</span></h3>
+            <p class="text-xs text-slate-600 mt-0.5"><span class="lang-bn">ভেন্যু: সেন্ট্রাল অডিটোরিয়াম এবং শিক্ষক ক্যাফেটেরিয়া, শাবিপ্রবি</span><span class="lang-en">Venue: Central Auditorium &amp; Teacher's Cafeteria, SUST</span></p>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-wrap justify-center gap-4">
+          <a href="schedule.html" class="btn btn-lg btn-green">
+            <i data-lucide="calendar-days" class="w-4 h-4"></i>
+            <span class="lang-bn">পূর্ণাঙ্গ অনুষ্ঠানসূচি ও ১৩টি সেশন দেখুন</span>
+            <span class="lang-en">View Full Schedule &amp; All 13 Sessions</span>
+          </a>
+          <a href="downloads/conference_schedule.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-lg btn-gold">
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+            <span class="lang-bn">অনুষ্ঠানসূচি দেখুন (PDF)</span>
+            <span class="lang-en">View Schedule (PDF)</span>
+          </a>
         </div>
       </div>
 
@@ -840,6 +901,14 @@
           <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-400"></i>
           <span class="lang-bn">ইনডেক্সড জার্নাল নির্বাচন (Indexed Journals)</span><span class="lang-en">Indexed Journal Selection</span>
         </span>
+      </div>
+      <div class="pt-3 flex flex-wrap justify-center gap-3">
+        <a href="downloads/abstract_book_icbll_2026.pdf" target="_blank" rel="noopener noreferrer"
+           class="btn btn-md btn-gold">
+          <i data-lucide="book-open" class="w-4 h-4"></i>
+          <span class="lang-bn">সম্মেলন প্রসিডিংস / সার-সংক্ষেপ সংকলন দেখুন (PDF)</span>
+          <span class="lang-en">View Conference Proceedings / Abstract Book (PDF)</span>
+        </a>
       </div>
     </div>
   </section>
@@ -879,23 +948,15 @@
 
           <!-- Patrons -->
           <div>
-            <h3 class="font-display text-xl font-bold mb-5 text-center text-slate-950 underline underline-offset-4 decoration-slate-300" data-i18n="committees.patron_heading"><span class="lang-bn">পেট্রন</span><span class="lang-en">Patrons</span></h3>
+            <h3 class="font-display text-xl font-bold mb-5 text-center text-slate-950 underline underline-offset-4 decoration-slate-300" data-i18n="committees.patron_heading"><span class="lang-bn">পেট্রন</span><span class="lang-en">Patron</span></h3>
             <div id="patron-list" class="grid gap-4">
 
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors">
               <h4 class="font-bold text-slate-900 text-base leading-snug">
-                <span class="lang-bn">প্রফেসর ডক্টর জিএম রবিউল ইসলাম</span><span class="lang-en">Professor Dr. GM Robiul Islam</span>
+                <span class="lang-bn">প্রফেসর ড. জি এম রবিউল ইসলাম</span><span class="lang-en">Professor Dr. G M Rabiul Islam</span>
               </h4>
               <p class="text-sm font-medium text-slate-900 mt-1">
                 <span class="lang-bn">উপ-উপাচার্য</span><span class="lang-en">Pro-Vice Chancellor</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn">শাবিপ্রবি</span><span class="lang-en">SUST</span>
-              </p>
-            </div>
-            <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors">
-              <h4 class="font-bold text-slate-900 text-base leading-snug">
-                <span class="lang-bn">ট্রেজারার</span><span class="lang-en">Treasurer</span>
-              </h4>
-              <p class="text-sm font-medium text-slate-900 mt-1">
-                <span class="lang-bn">শাবিপ্রবি</span><span class="lang-en">SUST</span>
               </p>
             </div>
 </div>
@@ -908,10 +969,10 @@
 
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors">
               <h4 class="font-bold text-slate-900 text-base leading-snug">
-                <span class="lang-bn">প্রফেসর ড. শরদিন্দু ভট্টাচার্য</span><span class="lang-en">Prof. Dr. Sharadindu Bhattacharya</span>
+                <span class="lang-bn">প্রফেসর ড. শরদিন্দু ভট্টাচার্য</span><span class="lang-en">Prof. Dr. Sharadindu Bhattacharjee</span>
               </h4>
               <p class="text-sm font-medium text-slate-900 mt-1">
-                <span class="lang-bn"></span><span class="lang-en">Advisor</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">SUST</span>
+                <span class="lang-bn">উপদেষ্টা</span><span class="lang-en">Advisor</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors">
@@ -919,7 +980,7 @@
                 <span class="lang-bn">প্রফেসর ড. মো. আশ্রাফুল করিম</span><span class="lang-en">Prof. Dr. Md. Ashraful Karim</span>
               </h4>
               <p class="text-sm font-medium text-slate-900 mt-1">
-                <span class="lang-bn"></span><span class="lang-en">Advisor</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn"></span>বাংলা বিভাগ, শাবিপ্রবি<span class="lang-en">SUST</span>
+                <span class="lang-bn">উপদেষ্টা</span><span class="lang-en">Advisor</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
             </div>
 </div>
@@ -933,26 +994,26 @@
 
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors">
               <h4 class="font-bold text-slate-900 text-base leading-snug">
-                <span class="lang-bn">প্রফেসর ড. মো. রিজাউল ইসলাম</span><span class="lang-en">Prof. Dr. Md. Rizaul Islam</span>
+                <span class="lang-bn">প্রফেসর ড. মো. রিজাউল ইসলাম</span><span class="lang-en">Prof. Dr. Md. Rejaul Islam</span>
               </h4>
               <p class="text-sm font-medium text-slate-900 mt-1">
-                <span class="lang-bn">আহ্বায়ক</span><span class="lang-en">Convenor</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn"></span>বাংলা বিভাগ, শাবিপ্রবি<span class="lang-en">SUST</span>
+                <span class="lang-bn">আহ্বায়ক</span><span class="lang-en">Convener</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors">
               <h4 class="font-bold text-slate-900 text-base leading-snug">
-                <span class="lang-bn">প্রফেসর ড. মো. ফয়জুল হক</span><span class="lang-en">Prof. Dr. Md. Faizul Haque</span>
+                <span class="lang-bn">প্রফেসর ড. মো. ফয়জুল হক</span><span class="lang-en">Prof. Dr. Md. Foyzul Haque</span>
               </h4>
               <p class="text-sm font-medium text-slate-900 mt-1">
-                <span class="lang-bn">সদস্য-সচিব</span><span class="lang-en">Member Secretary</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn"></span>বাংলা বিভাগ, শাবিপ্রবি<span class="lang-en">SUST</span>
+                <span class="lang-bn">সদস্য-সচিব</span><span class="lang-en">Member Secretary</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors">
               <h4 class="font-bold text-slate-900 text-base leading-snug">
-                <span class="lang-bn">প্রফেসর ড. শিরিন আক্তার সরকার</span><span class="lang-en">Prof. Dr. Shirin Akter Sarkar</span>
+                <span class="lang-bn">প্রফেসর ড. শিরিন আক্তার সরকার</span><span class="lang-en">Prof. Dr. Shirin Akter Sarker</span>
               </h4>
               <p class="text-sm font-medium text-slate-900 mt-1">
-                <span class="lang-bn">কোষাধ্যক্ষ</span><span class="lang-en">Treasurer</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn"></span>বাংলা বিভাগ, শাবিপ্রবি<span class="lang-en">SUST</span>
+                <span class="lang-bn">কোষাধ্যক্ষ</span><span class="lang-en">Treasurer</span> <span class="text-slate-400 mx-1">·</span> <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
             </div>
 </div>
@@ -960,84 +1021,84 @@
 
         <!-- Bottom Tier: Subcommittees -->
         <div class="max-w-5xl mx-auto pt-6 border-t border-slate-100">
-          <h3 class="font-display text-2xl font-bold mb-6 text-center text-slate-950 underline underline-offset-4 decoration-slate-300" data-i18n="committees.sub_heading"><span class="lang-bn">উপকমিটির আহ্বায়কবৃন্দ</span><span class="lang-en">Sub-committee Convenors</span></h3>
+          <h3 class="font-display text-2xl font-bold mb-6 text-center text-slate-950 underline underline-offset-4 decoration-slate-300" data-i18n="committees.sub_heading"><span class="lang-bn">উপকমিটির আহ্বায়কবৃন্দ</span><span class="lang-en">Sub-committee Conveners</span></h3>
           <div id="subcommittee-list" class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
 
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors flex flex-col justify-center">
               <h4 class="font-bold text-slate-900 text-[15px] leading-snug">
-                <span class="lang-bn">প্রফেসর ড. ফারজানা সিদ্দিকা</span><span class="lang-en">Prof. Dr. Farzana Siddika</span>
+                <span class="lang-bn">প্রফেসর ড. ফারজানা সিদ্দিকা</span><span class="lang-en">Prof. Dr. Farjana Siddika</span>
               </h4>
               <p class="text-[13px] font-medium text-slate-600 mt-1 mb-2">
                 <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
               <p class="text-[11px] font-bold text-emerald-800 mt-auto pt-2 border-t border-slate-100 uppercase tracking-wider">
-                <span class="lang-bn">ইভেন্ট ম্যানেজমেন্ট অ্যান্ড কালচারাল সাব-কমিটি</span><span class="lang-en">Event Management & Cultural Sub-committee</span>
+                <span class="lang-bn">ইভেন্ট ম্যানেজমেন্ট অ্যান্ড কালচারাল সাব-কমিটি</span><span class="lang-en">Event Management &amp; Cultural Sub-Committee</span>
               </p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors flex flex-col justify-center">
               <h4 class="font-bold text-slate-900 text-[15px] leading-snug">
-                <span class="lang-bn">প্রফেসর ড. মো. জফির উদ্দিন</span><span class="lang-en">Prof. Dr. Md. Jafir Uddin</span>
+                <span class="lang-bn">প্রফেসর ড. মো. জফির উদ্দিন</span><span class="lang-en">Prof. Dr. Md. Zafir Uddin</span>
               </h4>
               <p class="text-[13px] font-medium text-slate-600 mt-1 mb-2">
                 <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
               <p class="text-[11px] font-bold text-emerald-800 mt-auto pt-2 border-t border-slate-100 uppercase tracking-wider">
-                <span class="lang-bn">পেপার সেশন ম্যানেজমেন্ট সাব-কমিটি</span><span class="lang-en">Paper Session Management Sub-committee</span>
+                <span class="lang-bn">পেপার সেশন ম্যানেজমেন্ট সাব-কমিটি</span><span class="lang-en">Paper Session Management Sub-Committee</span>
               </p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors flex flex-col justify-center">
               <h4 class="font-bold text-slate-900 text-[15px] leading-snug">
-                <span class="lang-bn">প্রফেসর ড. মো. জাহাঙ্গীর আলম</span><span class="lang-en">Prof. Dr. Md. Jahangir Alam</span>
+                <span class="lang-bn">প্রফেসর ড. মো. জাহাঙ্গীর আলম</span><span class="lang-en">Prof. Dr. Md. Zahangir Alam</span>
               </h4>
               <p class="text-[13px] font-medium text-slate-600 mt-1 mb-2">
                 <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
               <p class="text-[11px] font-bold text-emerald-800 mt-auto pt-2 border-t border-slate-100 uppercase tracking-wider">
-                <span class="lang-bn">রেজিস্ট্রেশন সার্টিফিকেশন অ্যান্ড পাবলিকেশন ম্যানেজমেন্ট সাব-কমিটি</span><span class="lang-en">Registration, Certification & Publication Management Sub-committee</span>
+                <span class="lang-bn">রেজিস্ট্রেশন, সার্টিফিকেশন অ্যান্ড পাবলিকেশন ম্যানেজমেন্ট সাব-কমিটি</span><span class="lang-en">Registration, Certification &amp; Publication Management Sub-Committee</span>
               </p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors flex flex-col justify-center">
               <h4 class="font-bold text-slate-900 text-[15px] leading-snug">
-                <span class="lang-bn">ড. মো. মাসুদ পারভেজ</span><span class="lang-en">Dr. Md. Masud Parvez</span>
+                <span class="lang-bn">ড. মো. মাসুদ পারভেজ</span><span class="lang-en">Dr. Md. Masud Parvaj</span>
               </h4>
               <p class="text-[13px] font-medium text-slate-600 mt-1 mb-2">
                 <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
               <p class="text-[11px] font-bold text-emerald-800 mt-auto pt-2 border-t border-slate-100 uppercase tracking-wider">
-                <span class="lang-bn">এন্টারটেইনমেন্ট, অ্যাকমোডেশন-ট্রান্সপোর্ট-ট্যুর সাব-কমিটি</span><span class="lang-en">Entertainment, Accommodation, Transport & Tour Sub-committee</span>
+                <span class="lang-bn">এন্টারটেইনমেন্ট, অ্যাকমোডেশন অ্যান্ড ট্রান্সপোর্ট সাব-কমিটি</span><span class="lang-en">Entertainment, Accommodation &amp; Transport Sub-Committee</span>
               </p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors flex flex-col justify-center">
               <h4 class="font-bold text-slate-900 text-[15px] leading-snug">
-                <span class="lang-bn">প্রফেসর ড. মো. রিজাউল ইসলাম</span><span class="lang-en">Prof. Dr. Md. Rizaul Islam</span>
+                <span class="lang-bn">প্রফেসর ড. মো. রিজাউল ইসলাম</span><span class="lang-en">Prof. Dr. Md. Rejaul Islam</span>
               </h4>
               <p class="text-[13px] font-medium text-slate-600 mt-1 mb-2">
                 <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
               <p class="text-[11px] font-bold text-emerald-800 mt-auto pt-2 border-t border-slate-100 uppercase tracking-wider">
-                <span class="lang-bn">ফান্ডরেইজিং সাব-কমিটি</span><span class="lang-en">Fundraising Sub-committee</span>
+                <span class="lang-bn">ফান্ডরেইজিং সাব-কমিটি</span><span class="lang-en">Fundraising Sub-Committee</span>
               </p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors flex flex-col justify-center">
               <h4 class="font-bold text-slate-900 text-[15px] leading-snug">
-                <span class="lang-bn">প্রফেসর ড. নিলুফা আকতার</span><span class="lang-en">Prof. Dr. Nilufa Akter Sarkar</span>
+                <span class="lang-bn">প্রফেসর ড. নিলুফা আকতার</span><span class="lang-en">Prof. Dr. Nilufa Aktar</span>
               </h4>
               <p class="text-[13px] font-medium text-slate-600 mt-1 mb-2">
                 <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
               <p class="text-[11px] font-bold text-emerald-800 mt-auto pt-2 border-t border-slate-100 uppercase tracking-wider">
-                <span class="lang-bn">পারসেজ সাব-কমিটি</span><span class="lang-en">Purchase Sub-committee</span>
+                <span class="lang-bn">পারসেজ সাব-কমিটি</span><span class="lang-en">Purchase Sub-Committee</span>
               </p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm h-rise d2 hover:border-emerald-200 transition-colors flex flex-col justify-center">
               <h4 class="font-bold text-slate-900 text-[15px] leading-snug">
-                <span class="lang-bn">প্রফেসর ড. ফারজানা সিদ্দিকা</span><span class="lang-en">Prof. Dr. Farzana Siddika</span>
+                <span class="lang-bn">প্রফেসর ড. ফারজানা সিদ্দিকা</span><span class="lang-en">Prof. Dr. Farjana Siddika</span>
               </h4>
               <p class="text-[13px] font-medium text-slate-600 mt-1 mb-2">
                 <span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Dept. of Bangla, SUST</span>
               </p>
               <p class="text-[11px] font-bold text-emerald-800 mt-auto pt-2 border-t border-slate-100 uppercase tracking-wider">
-                <span class="lang-bn">একাডেমিক কমিটি</span><span class="lang-en">Academic Committee</span>
+                <span class="lang-bn">একাডেমিক সাব-কমিটি</span><span class="lang-en">Academic Sub-Committee</span>
               </p>
             </div>
           </div>
@@ -1046,25 +1107,126 @@
     </div>
   </section>
 
-  <!-- ── 8. DOWNLOADS — (বিভাগ · ০৮) ────────────────────────── -->
-  <section id="downloads" class="section-py bg-slate-50 border-b-2 border-slate-200" aria-labelledby="downloads-heading">
-    <div class="mx-auto max-w-6xl px-6">
+  <!-- ── 8. SPONSORS & PARTNERS — (বিভাগ · ০৮) ─────────────── -->
+  <section id="sponsors" class="section-py bg-slate-50 border-b-2 border-slate-200" aria-labelledby="sponsors-heading">
+    <div class="reveal mx-auto max-w-6xl px-6">
 
-      <div class="reveal text-center max-w-2xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto">
         <span class="section-eyebrow"><span class="lang-bn">বিভাগ · ০৮</span><span class="lang-en">Section · 08</span></span>
-        <h2 id="downloads-heading" class="font-display mt-2 text-3xl sm:text-4xl font-bold section-heading text-slate-950"><span class="lang-bn">প্রয়োজনীয় ফাইল ও ডাউনলোড</span><span class="lang-en">Required Files & Downloads</span></h2>
+        <h2 id="sponsors-heading" class="font-display mt-2 text-3xl sm:text-4xl font-bold section-heading text-slate-950">
+          <span class="lang-bn">পৃষ্ঠপোষক ও সহযোগী প্রতিষ্ঠানসমূহ</span>
+          <span class="lang-en">Sponsors &amp; Partners</span>
+        </h2>
         <span class="section-rule centered"></span>
         <p class="mt-5 text-base font-medium leading-relaxed text-slate-700">
-          <span class="lang-bn">সম্মেলনে অংশগ্রহণকারী গবেষকদের সুবিধার্থে প্রয়োজনীয় টেমপ্লেট, নির্দেশিকা ও আনুষঙ্গিক তথ্যাবলি।</span><span class="lang-en">Official templates, guidelines, and essential resources for conference researchers.</span>
+          <span class="lang-bn">প্রথম আন্তর্জাতিক বাংলা ভাষা ও সাহিত্য সম্মেলন-২০২৬ সফলভাবে আয়োজনে যেসব বিশ্ববিদ্যালয়, রাষ্ট্রীয় সংস্থা, কর্পোরেট, আর্থিক ও স্বাস্থ্যসেবা প্রতিষ্ঠান আন্তরিক সহযোগিতা ও পৃষ্ঠপোষকতা প্রদান করেছে, তাদের প্রতি আন্তরিক কৃতজ্ঞতা।</span>
+          <span class="lang-en">We extend our sincere gratitude to the universities, national bodies, corporate, financial, and healthcare institutions whose generous sponsorship and support made ICBLL-2026 possible.</span>
         </p>
       </div>
 
-      <div class="reveal mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+      <div class="mt-10 max-w-5xl mx-auto">
+        <div class="rounded-2xl overflow-hidden border-2 border-amber-200/80 bg-[#ede9dc] shadow-lg p-3 sm:p-5">
+          <img src="assets/sponsors-banner.jpg"
+               alt="ICBLL-2026 Sponsors and Partners including SUST, UGC Bangladesh, ICT Division, Sylhet City Corporation, Ibn Sina, Metropolitan University, Jalalabad Gas, Sonali Bank PLC, US-Bangla Airlines, Islami Bank Bangladesh PLC, Leading University, Ispahani Mirzapur, Mount Adora Hospital and others"
+               class="w-full h-auto rounded-xl object-contain mx-auto"
+               loading="lazy" decoding="async">
+        </div>
+      </div>
 
-        <div class="resource-card border-2 border-emerald-500/40 relative">
-          <div class="absolute -top-3 right-4 bg-emerald-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">
-            <span class="lang-bn">জরুরি নোটিশ</span><span class="lang-en">Urgent Notice</span>
+    </div>
+  </section>
+
+  <!-- ── 9. PROCEEDINGS & DOWNLOADS — (বিভাগ · ০৯) ───────────── -->
+  <section id="downloads" class="section-py bg-white border-b-2 border-slate-200" aria-labelledby="downloads-heading">
+    <div class="mx-auto max-w-6xl px-6">
+
+      <div class="reveal text-center max-w-2xl mx-auto">
+        <span class="section-eyebrow"><span class="lang-bn">বিভাগ · ০৯</span><span class="lang-en">Section · 09</span></span>
+        <h2 id="downloads-heading" class="font-display mt-2 text-3xl sm:text-4xl font-bold section-heading text-slate-950"><span class="lang-bn">সম্মেলন প্রসিডিংস ও প্রয়োজনীয় ফাইল</span><span class="lang-en">Conference Proceedings &amp; Downloads</span></h2>
+        <span class="section-rule centered"></span>
+        <p class="mt-5 text-base font-medium leading-relaxed text-slate-700">
+          <span class="lang-bn">সম্মেলনের সার-সংক্ষেপ সংকলন (প্রসিডিংস), পূর্ণাঙ্গ অনুষ্ঠানসূচি এবং অন্যান্য আনুষঙ্গিক নথিপত্রসমূহ।</span><span class="lang-en">Official Conference Abstract Book (Proceedings), programme schedule, templates, and essential resources.</span>
+        </p>
+      </div>
+
+      <!-- Featured Conference Proceedings / Abstract Book Showcase -->
+      <div class="reveal mt-10 rounded-2xl border-2 border-emerald-600/30 bg-gradient-to-br from-emerald-50/70 via-white to-amber-50/50 p-6 sm:p-8 shadow-md">
+        <div class="grid md:grid-cols-[200px_1fr] gap-6 sm:gap-8 items-center">
+          <a href="downloads/abstract_book_icbll_2026.pdf" target="_blank" rel="noopener noreferrer"
+             class="block w-44 sm:w-48 mx-auto rounded-xl overflow-hidden border-2 border-slate-200 shadow-lg hover:scale-[1.02] transition-transform">
+            <img src="assets/abstract-book-cover.jpg" alt="Abstract Book of ICBLL 2026 Cover" class="w-full h-auto object-cover" loading="lazy" decoding="async">
+          </a>
+
+          <div class="space-y-4 text-center md:text-left">
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-2">
+              <span class="px-3 py-1 rounded-full bg-emerald-700 text-white text-[11px] font-extrabold uppercase tracking-wider">
+                <span class="lang-bn">অফিশিয়াল প্রকাশনা</span><span class="lang-en">Official Publication</span>
+              </span>
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-bold">
+                <span class="lang-bn">১৫৬ পৃষ্ঠা · ২৭ নভেম্বর ২০২৬</span><span class="lang-en">156 Pages · 27 Nov 2026</span>
+              </span>
+            </div>
+
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-slate-950 leading-snug">
+              <span class="lang-bn">সম্মেলন প্রসিডিংস ও সার-সংক্ষেপ সংকলন (Abstract Book 2026)</span>
+              <span class="lang-en">Conference Proceedings &amp; Abstract Book (ICBLL 2026)</span>
+            </h3>
+
+            <p class="text-sm font-medium text-slate-700 leading-relaxed">
+              <span class="lang-bn">প্রথম আন্তর্জাতিক বাংলা ভাষা ও সাহিত্য সম্মেলন-২০২৬-এ উপস্থাপিত মূল প্রবন্ধ, ১২৬টি গবেষণাপত্রের সার-সংক্ষেপ, পূর্ণাঙ্গ অনুষ্ঠানসূচি এবং বাণীসমূহ সংবলিত অফিশিয়াল সংকলন। সম্পাদনা: <strong>প্রফেসর ড. মো. জাহাঙ্গীর আলম</strong>, প্রকাশনা: বাংলা বিভাগ, শাবিপ্রবি।</span>
+              <span class="lang-en">Official compilation containing keynote addresses, 126 research paper abstracts across 13 parallel sessions, complete conference schedule, and messages. Edited by <strong>Professor Dr. Md. Zahangir Alam</strong>, published by Department of Bangla, SUST.</span>
+            </p>
+
+            <div class="pt-2 flex flex-wrap justify-center md:justify-start gap-3">
+              <a href="downloads/abstract_book_icbll_2026.pdf" target="_blank" rel="noopener noreferrer"
+                 class="btn btn-md btn-green">
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+                <span class="lang-bn">প্রসিডিংস দেখুন (PDF)</span><span class="lang-en">View Proceedings (PDF)</span>
+              </a>
+              <a href="downloads/abstract_book_icbll_2026.pdf" download="Abstract_Book_ICBLL_2026.pdf"
+                 class="btn btn-md btn-outline">
+                <i data-lucide="download" class="w-4 h-4"></i>
+                <span class="lang-bn">ডাউনলোড PDF (২৫ MB)</span><span class="lang-en">Download PDF (25 MB)</span>
+              </a>
+            </div>
           </div>
+        </div>
+      </div>
+
+      <div class="reveal mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+
+        <div class="resource-card border-2 border-amber-500/40 relative">
+          <div class="absolute -top-3 right-4 bg-amber-600 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+            <span class="lang-bn">নতুন যুক্ত</span><span class="lang-en">Newly Added</span>
+          </div>
+          <div class="resource-icon bg-amber-50 text-amber-700">
+            <i data-lucide="calendar-days" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-base text-slate-950"><span class="lang-bn">সম্মেলনের পূর্ণাঙ্গ অনুষ্ঠানসূচি (PDF)</span><span class="lang-en">Conference Programme Schedule (PDF)</span></h3>
+            <p class="text-xs mt-1 font-medium leading-relaxed text-slate-700"><span class="lang-bn">উদ্বোধনী, মূল প্রবন্ধ, ১৩টি প্যারালাল সেশন (১–১৩) ও সমাপনী অনুষ্ঠানের পূর্ণাঙ্গ সময়সূচি (১৭ পৃষ্ঠা)।</span><span class="lang-en">Complete timeline of Inaugural, Keynote, 13 Parallel Sessions, and Closing events (17 pages).</span></p>
+          </div>
+          <a href="downloads/conference_schedule.pdf" target="_blank" rel="noopener noreferrer"
+             class="btn btn-md btn-gold mt-auto">
+            <i data-lucide="external-link" class="w-4 h-4"></i> <span class="lang-bn">অনুষ্ঠানসূচি দেখুন (PDF)</span><span class="lang-en">View Schedule (PDF)</span>
+          </a>
+        </div>
+
+        <div class="resource-card border border-emerald-200">
+          <div class="resource-icon bg-emerald-50 text-emerald-700">
+            <i data-lucide="layout-list" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-base text-slate-950"><span class="lang-bn">অনুষ্ঠানসূচি ও প্যারালাল সেশন (ওয়েব)</span><span class="lang-en">Interactive Programme Schedule</span></h3>
+            <p class="text-xs mt-1 font-medium leading-relaxed text-slate-700"><span class="lang-bn">সার্চ ও সেশন ফিল্টারসহ মূল সময়সূচি এবং ১৩টি প্যারালাল সেশনের ১২৬টি প্রবন্ধের পূর্ণাঙ্গ ওয়েব তালিকা।</span><span class="lang-en">Searchable web page featuring main schedule and all 126 papers across 13 parallel sessions.</span></p>
+          </div>
+          <a href="schedule.html"
+             class="btn btn-md btn-green mt-auto">
+            <i data-lucide="arrow-right" class="w-4 h-4"></i> <span class="lang-bn">শিডিউল পেজ দেখুন</span><span class="lang-en">Open Schedule Page</span>
+          </a>
+        </div>
+
+        <div class="resource-card">
           <div class="resource-icon bg-emerald-50 text-emerald-800">
             <i data-lucide="bell" class="w-6 h-6"></i>
           </div>
@@ -1124,44 +1286,17 @@
     </div>
   </section>
 
-  <!-- ── 9. SYLHET TRAVEL GUIDE — (বিভাগ · ০৯) ──────────────── -->
-  <section id="travel" class="section-py subtle-grid bg-white border-b-2 border-slate-200" aria-labelledby="travel-heading">
+  <!-- ── 10. SYLHET TRAVEL GUIDE — (বিভাগ · ১০) ──────────────── -->
+  <section id="travel" class="section-py subtle-grid bg-slate-50 border-b-2 border-slate-200" aria-labelledby="travel-heading">
     <div class="reveal mx-auto max-w-6xl px-6">
 
       <div class="text-center max-w-2xl mx-auto">
-        <span class="section-eyebrow"><span class="lang-bn">বিভাগ · ০৯</span><span class="lang-en">Section · 09</span></span>
-        <h2 id="travel-heading" class="font-display mt-2 text-3xl sm:text-4xl font-bold section-heading text-slate-950"><span class="lang-bn">সিলেট ভ্রমণ ও আবাসন নির্দেশিকা</span><span class="lang-en">Sylhet Travel & Accommodation Guide</span></h2>
+        <span class="section-eyebrow"><span class="lang-bn">বিভাগ · ১০</span><span class="lang-en">Section · 10</span></span>
+        <h2 id="travel-heading" class="font-display mt-2 text-3xl sm:text-4xl font-bold section-heading text-slate-950"><span class="lang-bn">সিলেট ভ্রমণ ও দর্শনীয় স্থানসমূহ</span><span class="lang-en">Explore Sylhet &amp; Sightseeing Spots</span></h2>
         <span class="section-rule centered"></span>
         <p class="mt-5 text-base font-medium leading-relaxed text-slate-700">
-          <span class="lang-bn">প্রাকৃতিক সৌন্দর্য ও সুফি-সাধনার পুণ্যভূমি সিলেটে আগত সম্মানীয় গবেষক, প্রতিনিধি ও অতিথিদের স্বাচ্ছন্দ্যময় আবাসন ও ভ্রমণ নির্দেশিকা।</span><span class="lang-en">Accommodation options and sightseeing guide for researchers and guests visiting Sylhet.</span>
+          <span class="lang-bn">প্রাকৃতিক সৌন্দর্য ও সুফি-সাধনার পুণ্যভূমি সিলেটের উল্লেখযোগ্য দর্শনীয় স্থানসমূহের পরিচিতি।</span><span class="lang-en">Discover the renowned natural landmarks and cultural heritage sites of Sylhet.</span>
         </p>
-      </div>
-
-      <div class="mt-12">
-        <h3 class="font-display text-xl font-bold flex items-center gap-2 mb-6 text-slate-950">
-          <i data-lucide="hotel" class="w-5 h-5 text-slate-900"></i>
-          <span class="lang-bn">আবাসন ব্যবস্থা</span><span class="lang-en">Recommended Accommodations</span>
-        </h3>
-        <div class="grid gap-4 md:grid-cols-3">
-          <div class="panel p-5 space-y-2">
-            <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-100 text-slate-900"><span class="lang-bn">শীঘ্রই আপডেট করা হবে</span><span class="lang-en">To be updated soon</span></span>
-            <h4 class="font-bold text-sm text-slate-950"><span class="lang-bn">আবাসন সুবিধা ১</span><span class="lang-en">Accommodation Option 1</span></h4>
-            <p class="text-xs font-medium leading-relaxed text-slate-700"><span class="lang-bn">আবাসনসংক্রান্ত বিস্তারিত তথ্যাবলি পরবর্তীতে এখানে সংযুক্ত করা হবে।</span><span class="lang-en">Detailed accommodation information will be published here shortly.</span></p>
-            <p class="text-xs font-bold text-amber-700"><span class="lang-bn">বুকিং সম্পর্কিত তথ্য শীঘ্রই আসবে</span><span class="lang-en">Booking information coming soon</span></p>
-          </div>
-          <div class="panel p-5 space-y-2">
-            <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-100 text-slate-900"><span class="lang-bn">শীঘ্রই আপডেট করা হবে</span><span class="lang-en">To be updated soon</span></span>
-            <h4 class="font-bold text-sm text-slate-950"><span class="lang-bn">আবাসন সুবিধা ২</span><span class="lang-en">Accommodation Option 2</span></h4>
-            <p class="text-xs font-medium leading-relaxed text-slate-700"><span class="lang-bn">আবাসনসংক্রান্ত বিস্তারিত তথ্যাবলি পরবর্তীতে এখানে সংযুক্ত করা হবে।</span><span class="lang-en">Detailed accommodation information will be published here shortly.</span></p>
-            <p class="text-xs font-bold text-amber-700"><span class="lang-bn">বুকিং সম্পর্কিত তথ্য শীঘ্রই আসবে</span><span class="lang-en">Booking information coming soon</span></p>
-          </div>
-          <div class="panel p-5 space-y-2">
-            <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-sky-100 text-sky-900"><span class="lang-bn">শীঘ্রই আপডেট করা হবে</span><span class="lang-en">To be updated soon</span></span>
-            <h4 class="font-bold text-sm text-slate-950"><span class="lang-bn">আবাসন সুবিধা ৩</span><span class="lang-en">Accommodation Option 3</span></h4>
-            <p class="text-xs font-medium leading-relaxed text-slate-700"><span class="lang-bn">আবাসনসংক্রান্ত বিস্তারিত তথ্যাবলি পরবর্তীতে এখানে সংযুক্ত করা হবে।</span><span class="lang-en">Detailed accommodation information will be published here shortly.</span></p>
-            <p class="text-xs font-bold text-slate-800"><span class="lang-bn">বুকিং সম্পর্কিত তথ্য শীঘ্রই আসবে</span><span class="lang-en">Booking information coming soon</span></p>
-          </div>
-        </div>
       </div>
 
       <div class="mt-12">
@@ -1215,11 +1350,11 @@
     </div>
   </section>
 
-  <!-- ── 10. CONTACT — (বিভাগ · ১০) ──────────────────────────── -->
-  <section id="contact" class="section-py bg-slate-50 border-b-2 border-slate-200" aria-labelledby="contact-heading">
+  <!-- ── 11. CONTACT — (বিভাগ · ১১) ──────────────────────────── -->
+  <section id="contact" class="section-py bg-white border-b-2 border-slate-200" aria-labelledby="contact-heading">
     <div class="reveal mx-auto max-w-4xl px-6 text-center">
 
-      <span class="section-eyebrow" data-i18n="contact_info.section_label"><span class="lang-bn">বিভাগ · ১০</span><span class="lang-en">SECTION · 10</span></span>
+      <span class="section-eyebrow" data-i18n="contact_info.section_label"><span class="lang-bn">বিভাগ · ১১</span><span class="lang-en">SECTION · 11</span></span>
       <h2 id="contact-heading" class="font-display mt-2 text-3xl sm:text-4xl font-bold section-heading text-slate-950"
           data-i18n="contact_info.heading"><span class="lang-bn">যোগাযোগ</span><span class="lang-en">Contact</span></h2>
       <span class="section-rule centered"></span>
@@ -1293,9 +1428,9 @@
         <span class="lang-en">Quick Links</span>
       </h4>
       <ul class="space-y-2 text-xs font-semibold text-slate-900">
-        <li><a href="#about" class="hover:text-slate-900 transition-colors flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-900"></i><span class="lang-bn">সম্মেলন পরিচিতি</span><span class="lang-en">About Conference</span></a></li>
-        <li><a href="#cfp" class="hover:text-slate-900 transition-colors flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-900"></i><span class="lang-bn">প্রবন্ধ আহ্বান ও ট্র্যাকিং</span><span class="lang-en">Call for Papers</span></a></li>
-        <li><a href="#dates" class="hover:text-slate-900 transition-colors flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-900"></i><span class="lang-bn">গুরুত্বপূর্ণ সময়সীমা</span><span class="lang-en">Important Dates</span></a></li>
+        <li><a href="schedule.html" class="hover:text-slate-900 transition-colors flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-900"></i><span class="lang-bn">পূর্ণাঙ্গ অনুষ্ঠানসূচি</span><span class="lang-en">Programme Schedule</span></a></li>
+        <li><a href="#downloads" class="hover:text-slate-900 transition-colors flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-900"></i><span class="lang-bn">প্রসিডিংস ও ডাউনলোড</span><span class="lang-en">Proceedings &amp; Downloads</span></a></li>
+        <li><a href="#sponsors" class="hover:text-slate-900 transition-colors flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-900"></i><span class="lang-bn">পৃষ্ঠপোষক ও সহযোগী</span><span class="lang-en">Sponsors &amp; Partners</span></a></li>
         <li><a href="#speakers" class="hover:text-slate-900 transition-colors flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-900"></i><span class="lang-bn">আলোচকবৃন্দ</span><span class="lang-en">Speakers</span></a></li>
         <li><a href="#committees" class="hover:text-slate-900 transition-colors flex items-center gap-1.5"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-900"></i><span class="lang-bn">সম্মেলন কমিটি</span><span class="lang-en">Committees</span></a></li>
       </ul>
@@ -1350,19 +1485,19 @@
   </div>
 </footer>
 
-<!-- ── STICKY DEADLINE BAR ───────────────────────────────────── -->
+<!-- ── STICKY CONFERENCE ARCHIVE / FULL PAPER BAR ─────────── -->
 <div id="deadline-sticky-bar" class="sticky-bar px-5 py-3 flex items-center justify-between gap-4"
-     role="complementary" aria-label="Abstract deadline reminder">
+     role="complementary" aria-label="Full paper and proceedings reminder">
   <div class="flex items-center gap-3 text-xs sm:text-sm font-semibold text-slate-200">
     <span class="w-2.5 h-2.5 rounded-full animate-pulse flex-shrink-0 bg-emerald-400"></span>
-    <span data-i18n="sticky.label"><span class="lang-bn">নিবন্ধনের শেষ তারিখ:</span><span class="lang-en">Registration Deadline:</span></span>
-    <strong class="text-amber-400" data-i18n="sticky.date"><span class="lang-bn">০৫ নভেম্বর ২০২৬</span><span class="lang-en">05 November 2026</span></strong>
+    <span><span class="lang-bn">পূর্ণাঙ্গ গবেষণাপত্র জমা:</span><span class="lang-en">Full Paper Submission:</span></span>
+    <strong class="text-amber-400"><span class="lang-bn">১৪ জানুয়ারি ২০২৭ পর্যন্ত</span><span class="lang-en">Until 14 January 2027</span></strong>
   </div>
   <div class="flex items-center gap-2 sm:gap-3">
-    <a href="submission.html"
-       class="btn btn-sm btn-green" data-i18n="sticky.btn_submit"><span class="lang-bn">সারসংক্ষেপ জমা দিন</span><span class="lang-en">Submit Abstract</span></a>
-    <a href="registration.html"
-       class="btn btn-sm btn-gold" data-i18n="sticky.btn_register"><span class="lang-bn">নিবন্ধন করুন</span><span class="lang-en">Register Now</span></a>
+    <a href="downloads/abstract_book_icbll_2026.pdf" target="_blank" rel="noopener noreferrer"
+       class="btn btn-sm btn-green"><span class="lang-bn">প্রসিডিংস (PDF)</span><span class="lang-en">Proceedings (PDF)</span></a>
+    <a href="schedule.html"
+       class="btn btn-sm btn-gold"><span class="lang-bn">অনুষ্ঠানসূচি</span><span class="lang-en">Schedule</span></a>
     <button id="deadline-bar-close" type="button" aria-label="Dismiss"
             class="text-slate-400 hover:text-white transition-colors ml-1">
       <i data-lucide="x" class="w-4 h-4"></i>
