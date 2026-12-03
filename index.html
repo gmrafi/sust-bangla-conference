@@ -97,7 +97,7 @@
 
     <!-- Brand Identity (Clean borderless logo) -->
     <a href="#home" class="flex items-center gap-3 sm:gap-3.5 shrink-0" aria-label="ICBLL-2026 Home">
-      <img src="assets/sust-logo.png" alt="SUST Logo" class="h-10 sm:h-11 w-auto object-contain shrink-0">
+      <img src="assets/sust-logo.png" alt="SUST Logo" class="h-10 sm:h-11 w-auto object-contain shrink-0" decoding="async" fetchpriority="high">
       <div>
         <p class="font-display font-bold text-lg sm:text-xl leading-none text-slate-950 whitespace-nowrap" data-i18n="meta.conference_short"><span class="lang-bn">আইসিবিএলএল-২০২৬</span><span class="lang-en">ICBLL-2026</span></p>
         <p class="text-xs font-bold mt-1 text-slate-900 hidden sm:block whitespace-nowrap" data-i18n="hero.eyebrow"><span class="lang-bn">বাংলা বিভাগ, শাবিপ্রবি</span><span class="lang-en">Department of Bangla, SUST</span></p>
@@ -293,7 +293,7 @@
           </div>
 
           <div class="mt-5 pt-4 flex items-center gap-4 border-t border-slate-200">
-            <img src="assets/sust-logo.png" alt="SUST Logo" class="h-11 w-auto object-contain shrink-0">
+            <img src="assets/sust-logo.png" alt="SUST Logo" class="h-11 w-auto object-contain shrink-0" decoding="async">
             <div>
               <p class="text-[13px] font-bold text-slate-950 leading-tight"><span class="lang-bn">বাংলা বিভাগ, শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়</span><span class="lang-en">Department of Bangla, Shahjalal University of Science and Technology</span></p>
               <p class="text-xs font-medium text-slate-600 mt-1"><span class="lang-bn">সিলেট-৩১১৪, বাংলাদেশ</span><span class="lang-en">Sylhet-3114, Bangladesh</span></p>
@@ -304,11 +304,11 @@
         <div class="h-rise d4 mt-4 grid grid-cols-2 gap-2">
           <div class="rounded-xl overflow-hidden border border-slate-200">
             <img src="assets/sust-gate.jpeg" alt="SUST Main Gate"
-                 class="w-full aspect-[4/3] sm:aspect-video object-cover">
+                 class="w-full aspect-[4/3] sm:aspect-video object-cover" decoding="async" fetchpriority="high">
           </div>
           <div class="rounded-xl overflow-hidden border border-slate-200">
             <img src="assets/sust-auditorium.jpeg" alt="SUST Tree-lined Avenue"
-                 class="w-full aspect-[4/3] sm:aspect-video object-cover">
+                 class="w-full aspect-[4/3] sm:aspect-video object-cover" decoding="async">
           </div>
         </div>
 
@@ -317,18 +317,18 @@
   </header>
 
   <!-- ── 1. OVERVIEW / ABOUT — (বিভাগ · ০১) ────────────────── -->
-  <section id="about" class="section-py subtle-grid bg-white border-b-2 border-slate-200" aria-labelledby="about-heading">
+  <section id="about" class="lazy-section section-py subtle-grid bg-white border-b-2 border-slate-200" aria-labelledby="about-heading">
     <div class="reveal mx-auto max-w-7xl px-6 grid lg:grid-cols-2 gap-16 items-center">
 
       <div class="relative h-[380px] max-w-lg mx-auto w-full lg:order-last">
         <div class="absolute top-0 left-0 w-[62%] h-48 rounded-2xl overflow-hidden shadow-lg border-4 border-white">
-          <img src="assets/sust-lake.jpeg" alt="SUST Historic Gate" class="w-full h-full object-cover" loading="lazy" decoding="async">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/sust-lake.jpeg" alt="SUST Historic Gate" class="w-full h-full object-cover" loading="lazy" decoding="async">
         </div>
         <div class="absolute bottom-0 right-0 w-[62%] h-52 rounded-2xl overflow-hidden shadow-xl border-4 border-white">
-          <img src="assets/sust-auditorium.jpeg" alt="SUST Tree-lined Campus Avenue" class="w-full h-full object-cover" loading="lazy" decoding="async">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/sust-auditorium.jpeg" alt="SUST Tree-lined Campus Avenue" class="w-full h-full object-cover" loading="lazy" decoding="async">
         </div>
         <div class="absolute top-[28%] left-[22%] w-[52%] h-[200px] rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
-          <img src="assets/sust-gate.jpeg" alt="SUST Main Campus Entrance" class="w-full h-full object-cover" loading="lazy" decoding="async">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/sust-gate.jpeg" alt="SUST Main Campus Entrance" class="w-full h-full object-cover" loading="lazy" decoding="async">
         </div>
       </div>
 
@@ -355,7 +355,7 @@
   </section>
 
   <!-- ── 2. CALL FOR PAPERS & TRACKS — (বিভাগ · ০২) ────────── -->
-  <section id="cfp" class="section-py bg-slate-50 border-b-2 border-slate-200" aria-labelledby="cfp-heading">
+  <section id="cfp" class="lazy-section section-py bg-slate-50 border-b-2 border-slate-200" aria-labelledby="cfp-heading">
     <div class="mx-auto max-w-7xl px-6">
 
       <div class="reveal text-center max-w-2xl mx-auto">
@@ -544,7 +544,7 @@
   </section>
 
   <!-- ── 3. IMPORTANT DATES — (বিভাগ · ০৩) ─────────────────── -->
-  <section id="dates" class="section-py subtle-grid bg-white border-b-2 border-slate-200" aria-labelledby="dates-heading">
+  <section id="dates" class="lazy-section section-py subtle-grid bg-white border-b-2 border-slate-200" aria-labelledby="dates-heading">
     <div class="reveal mx-auto max-w-6xl px-6">
 
       <div class="text-center max-w-2xl mx-auto">
@@ -604,7 +604,7 @@
   </section>
 
   <!-- ── 4. KEYNOTE SPEAKERS — (বিভাগ · ০৪) ────────────────── -->
-  <section id="speakers" class="section-py bg-slate-50 border-b-2 border-slate-200" aria-labelledby="speakers-heading">
+  <section id="speakers" class="lazy-section section-py bg-slate-50 border-b-2 border-slate-200" aria-labelledby="speakers-heading">
     <div class="mx-auto max-w-7xl px-6">
 
       <div class="reveal text-center max-w-2xl mx-auto">
@@ -623,7 +623,7 @@
         <!-- Theme Speaker -->
         <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="0">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_1_v2.jpg" alt="Prof. Dr. Syed Azizul Huq" class="w-full h-full object-cover" />
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/images/speakers/speaker_1_v2.jpg" alt="Prof. Dr. Syed Azizul Huq" class="w-full h-full object-cover" loading="lazy" decoding="async" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">প্রফেসর ড. সৈয়দ আজিজুল হক</span><span class="lang-en">Prof. Dr. Syed Azizul Huq</span>
@@ -645,7 +645,7 @@
         <!-- Guest of Honour & Keynote Speaker -->
         <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="1">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_3_v2.png" alt="Prof. Dr. Barunkumar Chakraborty" class="w-full h-full object-cover" />
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/images/speakers/speaker_3_v2.png" alt="Prof. Dr. Barunkumar Chakraborty" class="w-full h-full object-cover" loading="lazy" decoding="async" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">প্রফেসর ড. বরুণকুমার চক্রবর্তী</span><span class="lang-en">Prof. Dr. Barunkumar Chakraborty</span>
@@ -667,7 +667,7 @@
         <!-- Keynote 1 -->
         <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="2">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_2.png" alt="Prof. Dr. Mohammad Azam" class="w-full h-full object-cover" />
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/images/speakers/speaker_2.png" alt="Prof. Dr. Mohammad Azam" class="w-full h-full object-cover" loading="lazy" decoding="async" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">প্রফেসর ড. মোহাম্মদ আজম</span><span class="lang-en">Prof. Dr. Mohammad Azam</span>
@@ -689,7 +689,7 @@
         <!-- Keynote 2 -->
         <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="3">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_5_v2.png" alt="Prof. Dr. Sumita Chakraborty" class="w-full h-full object-cover" />
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/images/speakers/speaker_5_v2.png" alt="Prof. Dr. Sumita Chakraborty" class="w-full h-full object-cover" loading="lazy" decoding="async" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">প্রফেসর ড. সুমিতা চক্রবর্তী</span><span class="lang-en">Prof. Dr. Sumita Chakraborty</span>
@@ -711,7 +711,7 @@
         <!-- Keynote 3 -->
         <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="4">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_4.png" alt="Prof. Dr. Bela Das" class="w-full h-full object-cover" />
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/images/speakers/speaker_4.png" alt="Prof. Dr. Bela Das" class="w-full h-full object-cover" loading="lazy" decoding="async" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">প্রফেসর ড. বেলা দাস</span><span class="lang-en">Prof. Dr. Bela Das</span>
@@ -733,7 +733,7 @@
         <!-- Guest of Honour -->
         <article class="speaker-card bg-white p-6 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-emerald-200 transition-colors" data-speaker="5">
           <div class="speaker-avatar w-24 h-24 rounded-full overflow-hidden mx-auto bg-slate-100 flex items-center justify-center border-2 border-emerald-700/20">
-            <img src="assets/images/speakers/speaker_6.png" alt="Khilkhil Kazi" class="w-full h-full object-cover" />
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/images/speakers/speaker_6.png" alt="Khilkhil Kazi" class="w-full h-full object-cover" loading="lazy" decoding="async" />
           </div>
           <h3 class="font-display font-bold text-base mt-4 leading-snug text-slate-900">
             <span class="lang-bn">খিলখিল কাজী</span><span class="lang-en">Khilkhil Kazi</span>
@@ -792,7 +792,7 @@
   </div>
 
   <!-- ── 5. PROGRAMME SCHEDULE — (বিভাগ · ০৫) ───────────────── -->
-  <section id="schedule" class="section-py subtle-grid bg-white border-b-2 border-slate-200" aria-labelledby="schedule-heading">
+  <section id="schedule" class="lazy-section section-py subtle-grid bg-white border-b-2 border-slate-200" aria-labelledby="schedule-heading">
     <div class="mx-auto max-w-6xl px-6">
 
       <div class="reveal text-center max-w-2xl mx-auto">
@@ -914,7 +914,7 @@
   </section>
 
   <!-- ── 7. COMMITTEES — (বিভাগ · ০৭) ───────────────────────── -->
-  <section id="committees" class="section-py subtle-grid bg-white border-b-2 border-slate-200" aria-labelledby="committees-heading">
+  <section id="committees" class="lazy-section section-py subtle-grid bg-white border-b-2 border-slate-200" aria-labelledby="committees-heading">
     <div class="reveal mx-auto max-w-6xl px-6">
 
       <div class="text-center max-w-2xl mx-auto">
@@ -1108,7 +1108,7 @@
   </section>
 
   <!-- ── 8. SPONSORS & PARTNERS — (বিভাগ · ০৮) ─────────────── -->
-  <section id="sponsors" class="section-py bg-slate-50 border-b-2 border-slate-200" aria-labelledby="sponsors-heading">
+  <section id="sponsors" class="lazy-section section-py bg-slate-50 border-b-2 border-slate-200" aria-labelledby="sponsors-heading">
     <div class="reveal mx-auto max-w-6xl px-6">
 
       <div class="text-center max-w-2xl mx-auto">
@@ -1126,9 +1126,10 @@
 
       <div class="mt-10 max-w-5xl mx-auto">
         <div class="rounded-2xl overflow-hidden border-2 border-amber-200/80 bg-[#ede9dc] shadow-lg p-3 sm:p-5">
-          <img src="assets/sponsors-banner.jpg"
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+               data-src="assets/sponsors-banner.jpg"
                alt="ICBLL-2026 Sponsors and Partners including SUST, UGC Bangladesh, ICT Division, Sylhet City Corporation, Ibn Sina, Metropolitan University, Jalalabad Gas, Sonali Bank PLC, US-Bangla Airlines, Islami Bank Bangladesh PLC, Leading University, Ispahani Mirzapur, Mount Adora Hospital and others"
-               class="w-full h-auto rounded-xl object-contain mx-auto"
+               class="w-full aspect-[1600/971] rounded-xl object-contain mx-auto"
                loading="lazy" decoding="async">
         </div>
       </div>
@@ -1137,7 +1138,7 @@
   </section>
 
   <!-- ── 9. PROCEEDINGS & DOWNLOADS — (বিভাগ · ০৯) ───────────── -->
-  <section id="downloads" class="section-py bg-white border-b-2 border-slate-200" aria-labelledby="downloads-heading">
+  <section id="downloads" class="lazy-section section-py bg-white border-b-2 border-slate-200" aria-labelledby="downloads-heading">
     <div class="mx-auto max-w-6xl px-6">
 
       <div class="reveal text-center max-w-2xl mx-auto">
@@ -1154,7 +1155,7 @@
         <div class="grid md:grid-cols-[200px_1fr] gap-6 sm:gap-8 items-center">
           <a href="downloads/abstract_book_icbll_2026.pdf" target="_blank" rel="noopener noreferrer"
              class="block w-44 sm:w-48 mx-auto rounded-xl overflow-hidden border-2 border-slate-200 shadow-lg hover:scale-[1.02] transition-transform">
-            <img src="assets/abstract-book-cover.jpg" alt="Abstract Book of ICBLL 2026 Cover" class="w-full h-auto object-cover" loading="lazy" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/abstract-book-cover.jpg" alt="Abstract Book of ICBLL 2026 Cover" class="w-full aspect-[480/686] object-cover" loading="lazy" decoding="async">
           </a>
 
           <div class="space-y-4 text-center md:text-left">
@@ -1287,7 +1288,7 @@
   </section>
 
   <!-- ── 10. SYLHET TRAVEL GUIDE — (বিভাগ · ১০) ──────────────── -->
-  <section id="travel" class="section-py subtle-grid bg-slate-50 border-b-2 border-slate-200" aria-labelledby="travel-heading">
+  <section id="travel" class="lazy-section section-py subtle-grid bg-slate-50 border-b-2 border-slate-200" aria-labelledby="travel-heading">
     <div class="reveal mx-auto max-w-6xl px-6">
 
       <div class="text-center max-w-2xl mx-auto">
@@ -1307,7 +1308,7 @@
         <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           <div class="panel overflow-hidden space-y-3 shadow-sm hover:shadow-md transition-shadow">
             <div class="h-36 overflow-hidden">
-              <img src="assets/sylhet-ratargul.jpg" alt="Ratargul Swamp Forest" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async">
+              <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/sylhet-ratargul.jpg" alt="Ratargul Swamp Forest" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async">
             </div>
             <div class="p-4 pt-1 text-center space-y-1">
               <h4 class="font-bold text-sm text-slate-950"><span class="lang-bn">রাতারগুল সোয়াম্প ফরেস্ট</span><span class="lang-en">Ratargul Swamp Forest</span></h4>
@@ -1317,7 +1318,7 @@
 
           <div class="panel overflow-hidden space-y-3 shadow-sm hover:shadow-md transition-shadow">
             <div class="h-36 overflow-hidden">
-              <img src="assets/sylhet-jaflong.jpg" alt="Jaflong Zero Point" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async">
+              <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/sylhet-jaflong.jpg" alt="Jaflong Zero Point" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async">
             </div>
             <div class="p-4 pt-1 text-center space-y-1">
               <h4 class="font-bold text-sm text-slate-950"><span class="lang-bn">জাফলং ও জিরো পয়েন্ট</span><span class="lang-en">Jaflong & Zero Point</span></h4>
@@ -1327,7 +1328,7 @@
 
           <div class="panel overflow-hidden space-y-3 shadow-sm hover:shadow-md transition-shadow">
             <div class="h-36 overflow-hidden">
-              <img src="assets/sylhet-tea.jpg" alt="Malnicherra Tea Estate" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async">
+              <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/sylhet-tea.jpg" alt="Malnicherra Tea Estate" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async">
             </div>
             <div class="p-4 pt-1 text-center space-y-1">
               <h4 class="font-bold text-sm text-slate-950"><span class="lang-bn">মালনীছড়া চা বাগান</span><span class="lang-en">Malnicherra Tea Estate</span></h4>
@@ -1337,7 +1338,7 @@
 
           <div class="panel overflow-hidden space-y-3 shadow-sm hover:shadow-md transition-shadow">
             <div class="h-36 overflow-hidden">
-              <img src="assets/sylhet-mazar.jpg" alt="Hazrat Shah Jalal Mazar" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async">
+              <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/sylhet-mazar.jpg" alt="Hazrat Shah Jalal Mazar" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async">
             </div>
             <div class="p-4 pt-1 text-center space-y-1">
               <h4 class="font-bold text-sm text-slate-950"><span class="lang-bn">হযরত শাহজালাল (র.) মাজার</span><span class="lang-en">Shrine of Hazrat Shah Jalal (R.A.)</span></h4>
@@ -1351,7 +1352,7 @@
   </section>
 
   <!-- ── 11. CONTACT — (বিভাগ · ১১) ──────────────────────────── -->
-  <section id="contact" class="section-py bg-white border-b-2 border-slate-200" aria-labelledby="contact-heading">
+  <section id="contact" class="lazy-section section-py bg-white border-b-2 border-slate-200" aria-labelledby="contact-heading">
     <div class="reveal mx-auto max-w-4xl px-6 text-center">
 
       <span class="section-eyebrow" data-i18n="contact_info.section_label"><span class="lang-bn">বিভাগ · ১১</span><span class="lang-en">SECTION · 11</span></span>
@@ -1363,7 +1364,7 @@
 
       <div class="mt-10 rounded-2xl border border-slate-300 p-8 text-center space-y-5 bg-white shadow-md">
         <div class="w-16 h-16 rounded-2xl mx-auto flex items-center justify-center bg-white border border-slate-100 shadow-sm">
-          <img src="assets/sust-logo.png" alt="SUST Logo" class="w-12 h-12 object-contain">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/sust-logo.png" alt="SUST Logo" class="w-12 h-12 object-contain" loading="lazy" decoding="async">
         </div>
         <h3 class="font-display font-bold text-2xl text-slate-950"><span class="lang-bn">বাংলা বিভাগ, শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়</span><span class="lang-en">Department of Bangla, Shahjalal University of Science and Technology</span></h3>
         <p class="text-sm font-medium text-slate-700"><span class="lang-bn">সিলেট-৩১১৪, বাংলাদেশ</span><span class="lang-en">Sylhet-3114, Bangladesh</span></p>
@@ -1397,13 +1398,13 @@
 </main>
 
 <!-- ── FOOTER ─────────────────────────────────────────────────── -->
-<footer id="site-footer" class="bg-gradient-to-b from-slate-50 to-emerald-50/50 border-t-4 border-emerald-700 text-slate-900 px-6 pt-16 pb-12">
+<footer id="site-footer" class="lazy-section bg-gradient-to-b from-slate-50 to-emerald-50/50 border-t-4 border-emerald-700 text-slate-900 px-6 pt-16 pb-12">
   <div class="mx-auto max-w-7xl grid gap-10 md:grid-cols-12 text-sm">
     
     <!-- Col 1: Brand & Identity -->
     <div class="md:col-span-5 space-y-4">
       <div class="flex items-center gap-3">
-        <img src="assets/sust-logo.png" alt="SUST Logo" class="h-12 w-auto object-contain">
+        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="assets/sust-logo.png" alt="SUST Logo" class="h-12 w-auto object-contain" loading="lazy" decoding="async">
         <div>
           <h3 class="font-display font-bold text-lg text-slate-950 leading-tight" data-i18n="footer.title">
             <span class="lang-bn">প্রথম আন্তর্জাতিক বাংলা ভাষা ও সাহিত্য সম্মেলন-২০২৬</span>
