@@ -641,3 +641,28 @@ body {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
+
+/* ── Smart Lazy-Loading & Rendering Optimization ── */
+.lazy-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 560px;
+}
+
+img[data-src] {
+  opacity: 0;
+  background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+  background-size: 200% 100%;
+  animation: lazy-shimmer 1.35s infinite linear;
+}
+
+img.lazy-loaded {
+  opacity: 1;
+  animation: none;
+  background: transparent;
+  transition: opacity 0.28s ease-out;
+}
+
+@keyframes lazy-shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
