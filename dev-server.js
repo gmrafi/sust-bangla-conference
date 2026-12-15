@@ -46,7 +46,8 @@ const server = http.createServer((req, res) => {
   }
 
   // Static files server
-  let filePath = path.join(PUBLIC_DIR, req.url === '/' ? 'index.html' : req.url);
+  const cleanUrl = (req.url || '/').split('?')[0];
+  let filePath = path.join(PUBLIC_DIR, cleanUrl === '/' ? 'index.html' : cleanUrl);
   
   // Safe path traversal check
   if (!filePath.startsWith(PUBLIC_DIR)) {
